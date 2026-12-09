@@ -15,4 +15,5 @@ or see the live version on GitHub Pages (deployed by `.github/workflows/pages.ym
 ## Credits
 - Logo: supplied by the client (phone line cropped off).
 - Photos: Unsplash and Pexels (free licenses).
+- Service-area towns (Myrtle Beach, Conway, Florence, Georgetown, Charleston, Summerville) are placeholders; confirm with the client.
 - Fonts: Archivo and Figtree (SIL Open Font License).

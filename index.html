@@ -3,688 +3,652 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CS Septic &amp; Services | Septic Repair &amp; Installation in South Carolina</title>
-<meta name="description" content="Locally owned septic contractor in South Carolina. Septic repair, new systems, drain fields, aerobic systems, pumps, lift stations, risers and lids. Licensed and insured. Call (555) 010-0123.">
+<title>CS Septic &amp; Services | Septic Repair &amp; New Systems in South Carolina</title>
+<meta name="description" content="Locally owned septic contractor in South Carolina: septic repair, new septic systems, drain fields, aerobic systems, pumps &amp; lift stations, risers &amp; lids. Licensed and insured. Call (555) 010-0123.">
 <link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/figtree-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/hero-home.jpg" as="image">
+<link rel="preload" href="assets/img/hero-tanks.jpg" as="image">
 <style>
 @font-face{font-family:"Archivo";src:url(assets/fonts/archivo-var.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 @font-face{font-family:"Figtree";src:url(assets/fonts/figtree-var.woff2) format("woff2");font-weight:300 900;font-display:swap}
 
 :root{
-  --ink:#111111;          /* logo ink */
-  --ink-2:#1d1e20;
-  --ink-3:#2a2b2e;
-  --silver:#a3a3a3;       /* logo "S" grey */
-  --silver-2:#d6d5d0;
-  --paper:#f4f2ec;
-  --paper-2:#ebe8df;
-  --white:#ffffff;
-  --muted:#5c5b57;
-  --signal:#ffc20e;       /* call-to-action yellow */
-  --signal-2:#f0b000;
-  --line:rgba(17,17,17,.12);
-  --radius:22px;
-  --wrap:1240px;
+  --green:#5aa83a;        /* primary */
+  --green-d:#468b2b;      /* hover / text on light */
+  --green-l:#e4f1e2;      /* tint */
+  --mint:#f2f8f3;         /* section background */
+  --ink:#111814;          /* headings, logo ink */
+  --text:#2b332e;
+  --muted:#5e6a62;
+  --line:#e2e9e3;
+  --star:#f5a623;
+  --wrap:1200px;
   --display:"Archivo",system-ui,sans-serif;
   --body:"Figtree",system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:#fff;color:var(--text);font:17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 button,input,select,textarea{font:inherit;color:inherit}
 .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-
-h1,h2,h3,.display{font-family:var(--display);font-stretch:112%;letter-spacing:-.02em;margin:0;line-height:1.02}
-h2{font-size:clamp(34px,4.2vw,56px);font-weight:800}
-h3{font-size:21px;font-weight:750;line-height:1.2;letter-spacing:-.01em}
+h1,h2,h3{font-family:var(--display);font-stretch:104%;color:var(--ink);letter-spacing:-.02em;margin:0;line-height:1.1}
+h2{font-size:clamp(30px,3.6vw,46px);font-weight:750}
+h3{font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
 p{margin:0}
-.lede{font-size:19px;color:var(--muted);max-width:56ch}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
 
-/* pill eyebrow — echoes the outlined plate in the logo */
-.tag{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;font:700 12.5px/1 var(--display);font-stretch:118%;letter-spacing:.14em;text-transform:uppercase;border:1.5px solid currentColor;border-radius:999px;padding:9px 15px 8px}
-.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 3px rgba(255,194,14,.25)}
+/* breadcrumb-style section tag */
+.crumb{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 6px;font-size:13px;font-weight:600;color:var(--muted)}
+.crumb b{background:var(--green-l);color:var(--green-d);border-radius:999px;padding:3px 9px;font-weight:700;font-size:12px}
+.crumb svg{width:12px;height:12px;color:var(--green)}
+.sec-title{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:48px}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:750 16px/1 var(--display);font-stretch:108%;letter-spacing:-.005em;padding:18px 26px;border-radius:999px;border:0;cursor:pointer;transition:transform .15s ease,background .15s ease,box-shadow .15s ease;white-space:nowrap}
-.btn svg{width:19px;height:19px;flex:none}
-.btn-signal{background:var(--signal);color:var(--ink);box-shadow:0 10px 24px -10px rgba(255,194,14,.8)}
-.btn-signal:hover{background:var(--signal-2);transform:translateY(-1px)}
+/* pill buttons with circle icon */
+.btn{display:inline-flex;align-items:center;gap:12px;border:0;cursor:pointer;border-radius:999px;padding:7px 22px 7px 7px;font:700 15.5px/1 var(--display);letter-spacing:-.005em;white-space:nowrap;transition:background .15s,transform .15s}
+.btn .ic{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;flex:none;transition:transform .2s}
+.btn .ic svg{width:17px;height:17px}
+.btn:hover{transform:translateY(-1px)}
+.btn:hover .ic{transform:rotate(-45deg)}
+.btn-green{background:var(--green);color:#fff;box-shadow:0 10px 24px -12px rgba(70,139,43,.9)}
+.btn-green .ic{background:#fff;color:var(--green-d)}
+.btn-green:hover{background:var(--green-d)}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-white .ic{background:var(--green);color:#fff}
+.btn-white:hover .ic,.btn-green .ic.ph-ic{transform:none}
 .btn-ink{background:var(--ink);color:#fff}
-.btn-ink:hover{background:var(--ink-3);transform:translateY(-1px)}
-.btn-ghost{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.45)}
-.btn-ghost:hover{background:rgba(255,255,255,.16)}
-.btn-lg{padding:21px 30px;font-size:18px}
-:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:8px}
+.btn-ink .ic{background:var(--green);color:#fff}
+.btn-lg{font-size:17px;padding:8px 26px 8px 8px}
+.btn-lg .ic{width:44px;height:44px}
 
-/* ---------- top utility bar ---------- */
-.util{background:var(--ink);color:#d9d9d9;font-size:14px}
-.util .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:42px}
-.util-l{display:flex;gap:26px}
-.util-l>span{display:inline-flex;align-items:center;gap:8px}
-.util svg{width:15px;height:15px;color:var(--signal)}
-.util a{font-weight:700;color:#fff;white-space:nowrap}
-.util a:hover{color:var(--signal)}
+/* ---------- top bar ---------- */
+.topbar{background:var(--green);color:#fff;font-size:14px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:42px}
+.topbar a{font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.topbar .r{display:flex;gap:22px;align-items:center}
+.topbar .r span{display:inline-flex;gap:7px;align-items:center}
+.topbar svg{width:15px;height:15px}
 
 /* ---------- header ---------- */
-.hdr{position:sticky;top:0;z-index:40;background:rgba(244,242,236,.92);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
-.hdr.scrolled{border-bottom-color:var(--line)}
-.hdr .wrap{display:flex;align-items:center;gap:28px;height:96px}
-.logo img{height:70px;width:auto}
-.nav{display:flex;gap:4px;margin-left:12px}
-.nav a{font-weight:600;font-size:15.5px;padding:10px 13px;border-radius:999px;color:#2b2b2b}
-.nav a:hover{background:rgba(17,17,17,.06)}
-.hdr-cta{margin-left:auto;display:flex;align-items:center;gap:18px}
-.hdr-phone{display:flex;align-items:center;gap:12px;line-height:1.15}
-.hdr-phone .ic{width:42px;height:42px;border-radius:50%;background:var(--ink);color:var(--signal);display:grid;place-items:center}
-.hdr-phone .ic svg{width:18px;height:18px}
-.hdr-phone small{display:block;font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.02em}
-.hdr-phone b{font:800 19px/1.1 var(--display);font-stretch:108%;letter-spacing:-.01em}
-.hdr .btn{padding:15px 22px;font-size:15px}
-.menu-btn{display:none;margin-left:auto;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--ink);background:none;cursor:pointer}
+.hdr{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:24px;height:88px}
+.logo img{height:64px;width:auto}
+.nav{display:flex;gap:6px;margin:0 auto}
+.nav a{font-weight:600;font-size:15.5px;padding:9px 13px;border-radius:999px;color:var(--text);display:inline-flex;align-items:center;gap:5px}
+.nav a:hover{color:var(--green-d);background:var(--mint)}
+.nav svg{width:12px;height:12px}
+.hdr-phone{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:#fff;border-radius:999px;padding:6px 20px 6px 6px;font:800 17px/1 var(--display);letter-spacing:-.01em;box-shadow:0 10px 22px -12px rgba(70,139,43,.9)}
+.hdr-phone .ic{width:38px;height:38px;border-radius:50%;background:#fff;color:var(--green-d);display:grid;place-items:center}
+.hdr-phone svg{width:17px;height:17px}
+.hdr-phone:hover{background:var(--green-d)}
+.menu-btn{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer}
 .menu-btn svg{width:20px;height:20px;margin:auto}
 
 /* ---------- hero ---------- */
-.hero{padding:18px 0 0}
-.hero-card{position:relative;border-radius:30px;overflow:hidden;min-height:660px;color:#fff;display:flex;isolation:isolate;background:var(--ink)}
-.hero-card>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%;z-index:-2}
-.hero-card::before{content:"";position:absolute;inset:0;z-index:-1;background:
-  linear-gradient(90deg,rgba(13,13,13,.94) 0%,rgba(13,13,13,.86) 34%,rgba(13,13,13,.35) 62%,rgba(13,13,13,.05) 100%),
-  linear-gradient(0deg,rgba(13,13,13,.55) 0%,rgba(13,13,13,0) 35%)}
-.hero-in{padding:64px 64px 128px;max-width:800px;display:flex;flex-direction:column;gap:26px}
-.hero .tag{color:#fff;border-color:rgba(255,255,255,.5);align-self:flex-start}
-.hero h1{font-size:clamp(40px,4.9vw,70px);font-weight:850}
-.hero h1 em{font-style:normal;color:var(--signal)}
-.hero p.sub{font-size:20px;line-height:1.55;color:#e4e4e4;max-width:52ch}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.hero{position:relative;isolation:isolate;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 60%;z-index:-2}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,16,12,.9) 0%,rgba(10,16,12,.74) 45%,rgba(10,16,12,.38) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding-top:88px;padding-bottom:88px}
+.hero-l{display:flex;flex-direction:column;gap:24px}
+.g-pill{display:inline-flex;align-items:center;gap:12px;align-self:flex-start;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:6px 16px 6px 6px}
+.g-pill .g-ic{width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.g-pill .g-ic svg{width:21px;height:21px}
+.g-pill b{font:800 17px/1 var(--display);color:#fff}
+.g-pill small{font-size:14px;font-weight:600;color:#e6ece7}
+.stars{display:inline-flex;gap:2px;color:var(--star)}
+.stars svg{width:16px;height:16px}
+.hero h1{color:#fff;font-size:clamp(38px,4.7vw,60px);font-weight:800;line-height:1.06}
+.hero h1 span{color:#8fd16b}
+.hero .sub{font-size:19px;color:#dfe6e1;max-width:54ch}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-trust{display:flex;gap:22px;flex-wrap:wrap;font-weight:600;font-size:15px;color:#eef3ef;margin-top:4px}
+.hero-trust span{display:inline-flex;align-items:center;gap:8px}
+.hero-trust i{width:22px;height:22px;border-radius:50%;background:var(--green);display:grid;place-items:center}
+.hero-trust i svg{width:12px;height:12px;color:#fff}
 
-.g-reviews{display:inline-flex;align-items:center;gap:14px;background:#fff;color:var(--ink);border-radius:16px;padding:12px 18px 12px 14px;align-self:flex-start;box-shadow:0 18px 40px -18px rgba(0,0,0,.6)}
-.g-reviews .g{width:34px;height:34px;flex:none}
-.g-reviews .row{display:flex;align-items:center;gap:8px}
-.stars{display:inline-flex;gap:2px;color:#fbbc04}
-.stars svg{width:17px;height:17px}
-.g-reviews b{font:800 18px/1 var(--display)}
-.g-reviews small{display:block;font-size:13.5px;color:var(--muted);font-weight:600;margin-top:3px}
-.g-reviews .div{width:1px;align-self:stretch;background:var(--line)}
-
-.hero-float{position:absolute;right:36px;bottom:132px;background:rgba(17,17,17,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:18px 20px;display:flex;gap:14px;align-items:center;max-width:300px}
-.hero-float .pulse{width:44px;height:44px;border-radius:50%;background:var(--signal);color:var(--ink);display:grid;place-items:center;flex:none;position:relative}
-.hero-float .pulse::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--signal);opacity:.5;animation:ring 2.2s ease-out infinite}
-@keyframes ring{from{transform:scale(.8);opacity:.7}to{transform:scale(1.35);opacity:0}}
-.hero-float svg{width:20px;height:20px}
-.hero-float b{display:block;font:750 16px/1.25 var(--display);font-stretch:108%}
-.hero-float span{font-size:14px;color:#cfcfcf;line-height:1.35;display:block;margin-top:2px}
-
-/* trust strip overlapping hero */
-.trust{position:relative;z-index:2;margin:-86px 24px 0;background:#fff;border-radius:24px;box-shadow:0 30px 60px -30px rgba(17,17,17,.35);display:grid;grid-template-columns:repeat(4,1fr)}
-.trust div{display:flex;gap:16px;align-items:flex-start;padding:28px 26px}
-.trust div+div{border-left:1px solid var(--line)}
-.trust .ti{width:48px;height:48px;border-radius:14px;background:var(--paper);display:grid;place-items:center;flex:none}
-.trust .ti svg{width:24px;height:24px}
-.trust b{display:block;font:750 17px/1.2 var(--display);font-stretch:106%;margin-bottom:4px}
-.trust span{font-size:14.5px;color:var(--muted);line-height:1.45;display:block}
+.quote{background:#fff;color:var(--text);border-radius:20px;padding:32px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);scroll-margin-top:110px}
+.quote h2{font-size:26px;margin-bottom:4px}
+.quote .hint{font-size:14.5px;color:var(--muted);margin-bottom:20px}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:13.5px;font-weight:700;color:var(--ink)}
+.field label i{color:var(--green-d);font-style:normal}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:#f8fbf8;border-radius:10px;padding:12px 14px;font-size:15px;transition:border-color .15s,background .15s}
+.field textarea{min-height:84px;resize:vertical}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111814' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:16px;padding-right:38px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--green);background:#fff}
+.form .bad{border-color:#d33}
+.form-foot{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:4px}
+.form-foot small{font-size:13px;color:var(--muted)}
+.thanks{grid-column:1/-1;display:none;background:var(--green-l);color:var(--ink);border-radius:12px;padding:14px 16px;font-weight:600;font-size:15px}
+.form.sent .thanks{display:block}
 
 /* ---------- sections ---------- */
-section{padding:120px 0}
-.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:56px}
-.sec-head .l{display:flex;flex-direction:column;gap:20px;max-width:700px}
+section{padding:110px 0}
+.mint{background:var(--mint)}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.collage{position:relative;height:540px}
+.collage .a{position:absolute;right:0;top:0;width:68%;height:62%;border-radius:18px;object-fit:cover}
+.collage .b{position:absolute;left:8%;bottom:0;width:68%;height:52%;border-radius:18px;object-fit:cover;border:8px solid #fff;box-shadow:0 30px 50px -30px rgba(0,0,0,.4)}
+.seal{position:absolute;left:0;top:28px;width:150px;height:150px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 20px 40px -18px rgba(70,139,43,.9)}
+.seal svg.ring{position:absolute;inset:0;width:100%;height:100%;animation:spin 18s linear infinite}
+.seal .core{width:66px;height:66px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--green-d)}
+.seal .core svg{width:30px;height:30px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.about-copy{display:flex;flex-direction:column;gap:20px;align-items:flex-start}
+.about-copy>p{color:var(--muted)}
+.checks{list-style:none;margin:4px 0 8px;padding:0;display:grid;gap:16px}
+.checks li{display:flex;gap:12px}
+.checks .ck{width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;flex:none;margin-top:3px}
+.checks .ck svg{width:12px;height:12px}
+.checks p{color:var(--muted);font-size:16px}
+.checks b{color:var(--ink)}
 
 /* services */
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.svc{position:relative;background:#fff;border-radius:var(--radius);padding:10px;display:flex;flex-direction:column;border:1px solid rgba(17,17,17,.06);transition:transform .25s ease,box-shadow .25s ease,background .25s}
-.svc-img{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:var(--paper-2)}
-.svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.svc:hover .svc-img img{transform:scale(1.05)}
-.svc-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,0) 55%,rgba(17,17,17,.35))}
-.svc-body{position:relative;display:flex;flex-direction:column;gap:10px;padding:0 20px 20px;flex:1}
-.svc:hover{transform:translateY(-4px);box-shadow:0 30px 50px -30px rgba(17,17,17,.35)}
-.svc .num{position:absolute;z-index:1;top:14px;right:14px;font:750 12px/1 var(--display);font-stretch:118%;color:var(--ink);background:rgba(255,255,255,.92);border-radius:999px;padding:7px 10px;letter-spacing:.08em}
-.svc .si{width:60px;height:60px;border-radius:17px;background:var(--ink);color:var(--signal);display:grid;place-items:center;margin-top:-30px;margin-bottom:6px;box-shadow:0 0 0 6px #fff}
-.svc .si svg{width:30px;height:30px}
-.svc.feature .si{box-shadow:0 0 0 6px var(--ink)}
-.svc p{color:var(--muted);font-size:16px;line-height:1.55}
-.svc .more{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px}
-.svc .more svg{width:16px;height:16px;transition:transform .2s}
-.svc:hover .more svg{transform:translateX(4px)}
-.svc.feature{background:var(--ink);color:#fff;border-color:var(--ink)}
-.svc.feature p{color:#c9c9c9}
-.svc.feature .si{background:var(--signal);color:var(--ink)}
-.svc.feature .num{background:var(--signal)}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.tile{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:2.5/1;display:grid;place-items:center;text-align:center;color:#fff;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.tile::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(12,18,14,.55);transition:background .3s}
+.tile:hover img{transform:scale(1.06)}
+.tile:hover::before,.tile:focus-visible::before{background:rgba(40,90,28,.78)}
+.tile .in{display:flex;flex-direction:column;align-items:center;gap:8px;padding:20px}
+.tile h3{color:#fff;font-size:26px;font-weight:750}
+.tile p{font-size:15px;color:#eef3ef;max-width:40ch;max-height:0;opacity:0;overflow:hidden;transition:max-height .35s,opacity .35s}
+.tile:hover p,.tile:focus-visible p{max-height:80px;opacity:1}
+.center{display:flex;justify-content:center;margin-top:40px}
 
-/* why / about split */
-.why{background:#fff}
-.why-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:72px;align-items:center}
-.why-photo{position:relative}
-.why-photo img{border-radius:26px;aspect-ratio:4/4.3;object-fit:cover;width:100%;height:auto}
-.why-badge{position:absolute;left:-22px;bottom:34px;background:var(--ink);color:#fff;border-radius:20px;padding:22px 24px;display:flex;gap:16px;align-items:center;box-shadow:0 24px 50px -20px rgba(0,0,0,.55)}
-.why-badge .big{font:850 46px/1 var(--display);font-stretch:112%;color:var(--signal)}
-.why-badge small{font-size:14px;color:#cfcfcf;line-height:1.35;display:block}
-.why-badge .stars svg{width:15px;height:15px}
-.why-stamp{position:absolute;right:-18px;top:30px;width:124px;height:124px;border-radius:50%;background:var(--signal);display:grid;place-items:center;text-align:center;font:800 13px/1.15 var(--display);font-stretch:118%;letter-spacing:.06em;text-transform:uppercase;transform:rotate(-8deg);box-shadow:0 18px 40px -16px rgba(0,0,0,.45)}
-.why-stamp span{display:block;font-size:30px;letter-spacing:-.02em;margin-bottom:2px}
-.why-copy{display:flex;flex-direction:column;gap:24px}
-.checks{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:16px}
-.checks li{display:flex;gap:14px;align-items:flex-start}
-.checks .ck{width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--signal);display:grid;place-items:center;flex:none;margin-top:1px}
-.checks .ck svg{width:15px;height:15px}
-.checks b{display:block;font-weight:750}
-.checks span{color:var(--muted);font-size:16px}
-.why-cta{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:8px}
-.why-cta a.tel{font:800 22px/1 var(--display);font-stretch:110%;border-bottom:2px solid var(--signal);padding-bottom:4px}
-
-/* warning signs band */
-.signs{background:var(--ink);color:#fff;position:relative;overflow:hidden}
-.signs::before{content:"";position:absolute;right:-180px;top:-180px;width:560px;height:560px;border-radius:50%;border:90px solid rgba(255,255,255,.035)}
-.signs-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:64px;align-items:start;position:relative}
-.signs .tag{color:#fff;border-color:rgba(255,255,255,.4)}
-.signs h2{margin:22px 0 18px}
-.signs .lede{color:#bdbdbd}
-.sign-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:40px}
-.sign-list div{display:flex;gap:14px;align-items:center;padding:18px 20px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);font-weight:600}
-.sign-list svg{width:22px;height:22px;color:var(--signal);flex:none}
-.cc-img{margin:-28px -24px 6px;border-radius:18px;overflow:hidden;aspect-ratio:16/9}
-.cc-img img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
-.call-card{background:var(--signal);color:var(--ink);border-radius:26px;padding:40px 36px;display:flex;flex-direction:column;gap:18px;position:sticky;top:110px}
-.call-card .display{font-size:30px;font-weight:850}
-.call-card p{font-size:16.5px;color:#3a3420}
-.call-card a.num{font:850 clamp(32px,3.2vw,42px)/1 var(--display);font-stretch:108%;letter-spacing:-.02em;display:flex;align-items:center;gap:12px}
-.call-card a.num svg{width:32px;height:32px}
-.call-card .meta{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:700;border-top:1.5px solid rgba(17,17,17,.2);padding-top:18px}
-.call-card .meta span{display:inline-flex;gap:7px;align-items:center}
-.call-card .meta svg{width:16px;height:16px}
+/* why (bento) */
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--mint);border-radius:18px;padding:30px;display:flex;flex-direction:column;gap:10px;min-height:260px}
+.card .big{font:800 48px/1 var(--display);color:var(--ink);letter-spacing:-.03em}
+.card .big span{color:var(--green)}
+.card .lbl{font-weight:700;color:var(--ink)}
+.card p{color:var(--muted);font-size:15.5px}
+.card .push{margin-top:auto}
+.card.tall{grid-row:span 2;justify-content:space-between;gap:28px}
+.logo-plate{background:#fff;border-radius:14px;padding:26px 22px;display:grid;place-items:center;box-shadow:0 20px 40px -26px rgba(0,0,0,.35)}
+.logo-plate img{width:100%;max-width:240px}
+.plate-cap{margin-top:12px;background:var(--ink);color:#fff;border-radius:10px;padding:11px 14px;font:700 12.5px/1.2 var(--display);letter-spacing:.12em;text-transform:uppercase;text-align:center}
+.ph{border-radius:18px;overflow:hidden;min-height:260px}
+.ph img{width:100%;height:100%;object-fit:cover}
+.gstars{display:flex;align-items:center;gap:10px}
+.gstars svg.g{width:26px;height:26px}
 
 /* process */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:s}
-.step{background:#fff;border-radius:var(--radius);padding:10px 10px 30px;position:relative;overflow:hidden;border:1px solid rgba(17,17,17,.06)}
-.step>:not(.step-img){margin-left:20px;margin-right:20px}
-.step-img{border-radius:16px;overflow:hidden;aspect-ratio:16/10;margin-bottom:26px;position:relative;z-index:2}
-.step-img img{width:100%;height:100%;object-fit:cover}
-.step-img::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(17,17,17,0) 50%,rgba(17,17,17,.45))}
-.step-img::after{z-index:2}
-.step{counter-increment:s}
-.step-img::after{content:"0" counter(s);position:absolute;left:16px;bottom:12px;font:900 64px/1 var(--display);font-stretch:118%;color:#fff;letter-spacing:-.04em;text-shadow:0 4px 24px rgba(0,0,0,.35)}
-.step:nth-child(3) .step-img::after{color:var(--signal)}
-.step>*{position:relative;z-index:1}
-.step .st{display:inline-flex;font:700 12.5px/1 var(--display);font-stretch:118%;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
-.step h3{font-size:24px;margin-bottom:10px}
-.step p{color:var(--muted);font-size:16px}
-.step .bar{height:6px;border-radius:6px;background:var(--paper-2);margin-top:28px;overflow:hidden}
-.step .bar i{display:block;height:100%;background:var(--ink);border-radius:6px}
-.step:nth-child(1) .bar i{width:33%}
-.step:nth-child(2) .bar i{width:66%}
-.step:nth-child(3) .bar i{width:100%;background:var(--signal)}
+.proc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:56px}
+.proc-head .l{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.steps svg.line{position:absolute;left:0;top:0;width:100%;height:120px;z-index:0;overflow:visible}
+.step{position:relative;z-index:1;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
+.step:nth-of-type(odd){margin-top:40px}
+.step .orb{position:relative;width:78px;height:78px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--green-d);box-shadow:0 0 0 10px rgba(90,168,58,.12);margin-bottom:12px;transition:.3s}
+.step .orb svg{width:32px;height:32px}
+.step .orb b{position:absolute;top:-4px;left:-4px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font:800 12px/26px var(--display)}
+.step.on .orb,.step:hover .orb{background:var(--green);color:#fff;box-shadow:0 0 0 10px rgba(90,168,58,.22)}
+.step p{color:var(--muted);font-size:15.5px;max-width:28ch}
 
-/* reviews */
-.reviews{background:var(--paper-2)}
-.rev-summary{display:flex;align-items:center;gap:18px;background:#fff;border-radius:20px;padding:18px 24px}
-.rev-summary .g{width:40px;height:40px}
-.rev-summary b{font:850 34px/1 var(--display)}
-.rev-summary small{display:block;color:var(--muted);font-size:14px;font-weight:600;margin-top:4px}
-.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.rev{background:#fff;border-radius:var(--radius);padding:30px;display:flex;flex-direction:column;gap:18px}
-.rev .top{display:flex;justify-content:space-between;align-items:center}
-.rev .top .g{width:22px;height:22px}
-.rev blockquote{margin:0;font-size:17.5px;line-height:1.6}
-.rev .who{display:flex;gap:12px;align-items:center;margin-top:auto;padding-top:6px}
-.rev .av{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:800 15px/1 var(--display)}
-.rev .who b{display:block;font-size:15.5px}
+/* service area */
+.area{padding:0;background:var(--mint)}
+.area-map{position:relative;height:520px;background:#16231b;overflow:hidden}
+.area-map svg{position:absolute;right:7%;top:50%;transform:translateY(-50%);height:86%;width:auto}
+.area-map::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(90,168,58,.2),transparent 60%);pointer-events:none}
+.area-bottom{display:grid;grid-template-columns:440px 1fr;gap:64px;padding-bottom:90px}
+.area-card{position:relative;align-self:start;margin-top:-400px;background:#fff;border-radius:20px;padding:34px 30px 30px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45);z-index:2}
+.area-card h2{font-size:32px;text-align:center;margin-bottom:22px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+.chips span{background:var(--mint);border:1px solid transparent;border-radius:999px;padding:10px 12px;text-align:center;font-weight:600;font-size:15px;color:var(--ink)}
+.chips span:first-child{border-color:var(--green);background:#fff}
+.chips span.wide{grid-column:1/-1;color:var(--muted)}
+.area-card .btn{width:100%;justify-content:center}
+.area-bottom .r{display:flex;flex-direction:column;gap:14px;align-items:flex-start;padding-top:56px}
+.area-bottom .r p{color:var(--muted);max-width:52ch}
+
+/* testimonials */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev{background:var(--mint);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:16px;margin:0;position:relative}
+.rev blockquote{margin:0;color:var(--text);font-size:16.5px;line-height:1.65}
+.rev .who{display:flex;align-items:center;gap:12px;margin-top:auto;border-top:1px solid var(--line);padding-top:16px}
+.rev .av{width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font:800 16px/1 var(--display)}
+.rev .who b{display:block;color:var(--ink);font-size:15.5px}
 .rev .who span{font-size:13.5px;color:var(--muted)}
-.ph{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--paper);border-radius:999px;padding:5px 9px}
+.rev .who svg.g{width:24px;height:24px;margin-left:auto}
+.tagph{position:absolute;top:26px;right:24px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:#fff;border-radius:999px;padding:4px 9px}
+.rev-sum{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:34px;font-weight:600;color:var(--muted)}
+.rev-sum svg.g{width:24px;height:24px}
+.rev-sum b{color:var(--ink);font-family:var(--display);font-size:18px}
 
-/* estimate form */
-.est-card{display:grid;grid-template-columns:.9fr 1.1fr;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -40px rgba(17,17,17,.35)}
-.est-l{background:var(--ink) url(assets/img/lawn.jpg) center/cover;position:relative;color:#fff;padding:56px 48px;display:flex;flex-direction:column;gap:22px;isolation:isolate}
-.est-l::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,.93) 0%,rgba(17,17,17,.82) 55%,rgba(17,17,17,.6) 100%);z-index:-1}
-.est-l .tag{color:#fff;border-color:rgba(255,255,255,.4);align-self:flex-start}
-.est-l p{color:#cfcfcf}
-.est-l .or{margin-top:auto;padding-top:28px;border-top:1px solid rgba(255,255,255,.18)}
-.est-l .or small{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--silver);margin-bottom:10px}
-.est-l .or a{font:850 34px/1 var(--display);font-stretch:108%;letter-spacing:-.02em;color:var(--signal)}
-.est-l ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-weight:600;font-size:15.5px}
-.est-l li{display:flex;gap:10px;align-items:center}
-.est-l li svg{width:18px;height:18px;color:var(--signal)}
-.est-form{padding:52px 48px;display:grid;grid-template-columns:1fr 1fr;gap:16px 16px;align-content:start}
-.est-form h3{grid-column:1/-1;font-size:26px}
-.est-form .hint{grid-column:1/-1;color:var(--muted);font-size:15px;margin:-6px 0 8px}
-.field{display:flex;flex-direction:column;gap:7px}
-.field.full{grid-column:1/-1}
-.field label{font-size:14px;font-weight:700}
-.field input,.field select,.field textarea{width:100%;border:1.5px solid var(--silver-2);background:#fbfaf7;border-radius:14px;padding:15px 16px;font-size:16px;transition:border-color .15s,background .15s}
-.field textarea{min-height:104px;resize:vertical}
-.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:18px;padding-right:44px}
-.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--ink);background:#fff}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips label{cursor:pointer;position:relative}
-.field .chips input{position:absolute;left:0;top:0;width:1px;height:1px;padding:0;border:0;opacity:0;pointer-events:none}
-.chips span{display:inline-block;padding:10px 15px;border-radius:999px;border:1.5px solid var(--silver-2);font-size:14.5px;font-weight:600;transition:all .15s}
-.chips input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
-.chips input:focus-visible+span{outline:3px solid var(--signal);outline-offset:2px}
-.est-form .submit{grid-column:1/-1;display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:6px}
-.est-form .submit small{color:var(--muted);font-size:13.5px}
-.thanks{grid-column:1/-1;display:none;background:var(--paper);border-radius:16px;padding:18px 20px;font-weight:600}
-.est-form.sent .thanks{display:block}
+/* faq */
+.faq .head{margin-bottom:40px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.faq-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:start}
+.faq-img{border-radius:18px;overflow:hidden;position:relative;aspect-ratio:4/3.2}
+.faq-img img{width:100%;height:100%;object-fit:cover}
+.faq-img .call{position:absolute;left:16px;bottom:16px;background:#fff;border-radius:14px;padding:12px 18px 12px 12px;display:flex;align-items:center;gap:12px;box-shadow:0 16px 30px -18px rgba(0,0,0,.5)}
+.faq-img .call .ic{width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;flex:none}
+.faq-img .call .ic svg{width:19px;height:19px}
+.faq-img .call small{display:block;color:var(--muted);font-size:13px;font-weight:600}
+.faq-img .call b{font:800 20px/1.1 var(--display);color:var(--ink)}
+.acc{display:grid;gap:12px}
+.acc details{background:#fff;border-radius:14px;transition:background .2s}
+.acc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 20px;font:700 16.5px/1.35 var(--display);color:var(--ink)}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary i{width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;flex:none;transition:transform .25s,background .2s}
+.acc summary i svg{width:14px;height:14px}
+.acc details[open]{background:var(--green)}
+.acc details[open] summary{color:#fff}
+.acc details[open] summary i{background:#fff;color:var(--green-d);transform:rotate(180deg)}
+.acc .ans{padding:0 20px 20px;color:#f1faee;font-size:15.5px}
 
-/* final cta */
-.final{padding:0 0 120px}
-.final-card{position:relative;border-radius:30px;overflow:hidden;color:#fff;padding:96px 64px;isolation:isolate;text-align:center}
-.final-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.final-card::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(13,13,13,.72) 0%,rgba(13,13,13,.88) 70%);z-index:-1}
-.final-card h2{font-size:clamp(36px,4.8vw,64px);max-width:16ch;margin:22px auto 18px}
-.final-card p{color:#d6d6d6;font-size:19px;max-width:52ch;margin:0 auto 34px}
-.final-card .tag{color:#fff;border-color:rgba(255,255,255,.45)}
-.final-card .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+/* cta band */
+.cta{position:relative;isolation:isolate;color:#fff;padding:90px 0}
+.cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;z-index:-2}
+.cta::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,16,12,.9),rgba(10,16,12,.55))}
+.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
+.cta h2{color:#fff;max-width:18ch}
+.cta p{color:#dfe6e1;margin-top:12px;max-width:54ch}
+.cta .btns{display:flex;flex-direction:column;gap:12px;align-items:flex-end}
 
 /* footer */
-footer{background:var(--ink);color:#bdbdbd;padding:80px 0 0;font-size:15.5px}
-.ft-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:48px;padding-bottom:64px}
-.ft-grid img{height:92px;width:auto;margin-bottom:24px}
-.ft-grid h4{font:750 13px/1 var(--display);font-stretch:118%;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin:6px 0 22px}
-.ft-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-.ft-grid a:hover{color:#fff}
-.ft-phone{font:850 28px/1 var(--display);font-stretch:108%;color:var(--signal)!important;display:inline-block;margin-bottom:14px}
-.ft-bot{border-top:1px solid rgba(255,255,255,.1);padding:24px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px;color:#8d8d8d}
-.ft-badges{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
-.ft-badges span{border:1.5px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 13px;font-size:13px;font-weight:700;color:#e6e6e6}
+footer{padding:80px 0 0;color:var(--muted);font-size:15.5px}
+.ft{display:grid;grid-template-columns:1.4fr .8fr 1.1fr 1.1fr;gap:48px;padding-bottom:56px}
+.ft .logo img{height:84px;margin-bottom:18px}
+.ft h4{font:700 19px/1 var(--display);color:var(--ink);margin:6px 0 22px}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.ft a:hover{color:var(--green-d)}
+.ft .ci li{display:flex;gap:10px;align-items:flex-start}
+.ft .ci svg{width:18px;height:18px;color:var(--green-d);flex:none;margin-top:3px}
+.ft .ci b{color:var(--ink)}
+.social{display:flex;gap:10px;margin-top:20px}
+.social a{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--ink)}
+.social a:first-child{background:var(--green);border-color:var(--green);color:#fff}
+.social svg{width:16px;height:16px}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.work img{border-radius:10px;aspect-ratio:1;object-fit:cover;width:100%}
+.ft-bot{border-top:1px solid var(--line);padding:22px 0;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
 
-/* mobile call bar */
 .mbar{display:none}
 
 /* reveal */
-.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.hero-float .pulse::after{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.seal svg.ring{animation:none}html{scroll-behavior:auto}}
 
 /* ---------- responsive ---------- */
-@media (max-width:1180px){
+@media (max-width:1100px){
   .nav{display:none}
+  .hdr-phone{margin-left:auto}
   .menu-btn{display:grid}
-  .hdr-cta{margin-left:auto}
-  .hdr-cta+.menu-btn{margin-left:0}
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .quote{max-width:640px}
+  .about .wrap,.faq-grid{grid-template-columns:1fr}
+  .about .wrap{gap:56px}
+  .collage{max-width:560px}
+  .bento{grid-template-columns:1fr 1fr}
+  .card.tall{grid-row:auto}
+  .steps{grid-template-columns:1fr 1fr;row-gap:40px}
+  .steps svg.line{display:none}
+  .step:nth-of-type(odd){margin-top:0}
+  .area-bottom{grid-template-columns:1fr;gap:0}
+  .area-card{max-width:480px}
+  .ft{grid-template-columns:1fr 1fr}
 }
-@media (max-width:1024px){
-  .trust{grid-template-columns:1fr 1fr}
-  .trust div:nth-child(3){border-left:0}
-  .trust div:nth-child(n+3){border-top:1px solid var(--line)}
-  .svc-grid,.rev-grid{grid-template-columns:1fr 1fr}
-  .why-grid,.signs-grid,.est-card{grid-template-columns:1fr}
-  .why-grid{gap:56px}
-  .call-card{position:static}
-  .hero-float{display:none}
-  .ft-grid{grid-template-columns:1fr 1fr}
-  .steps{grid-template-columns:1fr}
-}
-@media (max-width:760px){
-  body{font-size:16px;padding-bottom:76px}
+@media (max-width:720px){
+  body{font-size:16px;padding-bottom:74px}
   .wrap{padding:0 16px}
-  .util{font-size:13.5px}
-  .util-l>span:nth-child(2),.util .hours,.util .long{display:none}
-  .tag{font-size:11px;letter-spacing:.1em;padding:8px 12px 7px}
-  .hero .tag{font-stretch:100%;letter-spacing:.07em;white-space:nowrap;font-size:10.5px}
-  .why-photo img{aspect-ratio:4/3.6}
-  .svc-body{padding:0 14px 16px}
-  .hdr .wrap{height:70px;gap:12px}
+  .topbar .r{display:none}
+  .topbar .wrap{justify-content:center;font-size:13.5px}
+  .hdr .wrap{height:72px;gap:10px}
   .logo img{height:50px}
-  .hdr-phone div,.hdr .btn{display:none}
-  .hdr-phone .ic{width:46px;height:46px}
-  .hero{padding-top:10px}
-  .hero-card{border-radius:22px;min-height:0}
-  .hero-card>img{object-position:70% 50%}
-  .hero-card::before{background:linear-gradient(180deg,rgba(13,13,13,.78) 0%,rgba(13,13,13,.86) 60%,rgba(13,13,13,.95) 100%)}
-  .hero-in{padding:36px 22px 120px;gap:20px}
-  .hero p.sub{font-size:17px}
-  .hero-ctas .btn{width:100%}
-  .g-reviews{padding:10px 14px 10px 12px;gap:12px}
-  .trust{margin:-92px 10px 0;grid-template-columns:1fr}
-  .trust div{padding:20px}
-  .trust div+div{border-left:0;border-top:1px solid var(--line)}
-  section{padding:84px 0}
-  .sec-head{flex-direction:column;align-items:flex-start;margin-bottom:36px}
-  .svc-grid,.rev-grid,.sign-list{grid-template-columns:1fr}
-  .why-badge{left:12px;bottom:12px;padding:16px 18px}
-  .why-badge .big{font-size:36px}
-  .why-stamp{right:8px;top:12px;width:100px;height:100px;font-size:11px}
-  .why-stamp span{font-size:24px}
-  .call-card{padding:30px 24px}
-  .est-l,.est-form{padding:34px 22px}
-  .est-form{grid-template-columns:1fr}
-  .final{padding-bottom:84px}
-  .final-card{padding:64px 22px;border-radius:22px}
-  .ft-grid{grid-template-columns:1fr;gap:36px}
-  .mbar{display:grid;grid-template-columns:1.3fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(17,17,17,.96);backdrop-filter:blur(10px)}
-  .mbar .btn{padding:16px 12px;font-size:15.5px}
+  .hdr-phone{padding:5px;font-size:0;gap:0}
+  .hdr-phone .ic{width:40px;height:40px}
+  .hero .wrap{padding-top:40px;padding-bottom:40px}
+  .hero::before{background:linear-gradient(180deg,rgba(10,16,12,.8),rgba(10,16,12,.9))}
+  .hero .sub{font-size:17px}
+  .hero-ctas .btn{flex:1 1 100%;justify-content:center}
+  .hero-trust{gap:10px 16px;font-size:14px}
+  .g-pill{gap:8px;padding-right:12px}
+  .g-pill small{font-size:12.5px}
+  .quote{padding:24px 18px}
+  .form{grid-template-columns:1fr}
+  section{padding:80px 0}
+  .collage{height:400px}
+  .seal{width:112px;height:112px}
+  .seal .core{width:50px;height:50px}
+  .svc-grid{grid-template-columns:1fr}
+  .tile{aspect-ratio:auto;min-height:190px}
+  .tile p{max-height:80px;opacity:1}
+  .bento,.rev-grid,.steps{grid-template-columns:1fr}
+  .card{min-height:0}
+  .proc-head{flex-direction:column;align-items:flex-start}
+  .area-map{height:340px}
+  .area-map svg{right:50%;transform:translate(50%,-50%);height:78%}
+  .area-card{margin-top:-80px;padding:28px 20px 22px}
+  .area-bottom .r{padding-top:36px}
+  .cta .btns{align-items:stretch;width:100%}
+  .cta .btn{justify-content:center}
+  .ft{grid-template-columns:1fr;gap:36px}
+  .mbar{display:grid;grid-template-columns:1.2fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -10px 30px -20px rgba(0,0,0,.4)}
+  .mbar .btn{justify-content:center;padding:6px 14px 6px 6px}
 }
 </style>
 </head>
 <body>
 
-<!-- SVG sprite -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></symbol>
     <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.6 2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
-    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.3 7.5 9.5 4.4-1.2 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12.2 2.3 2.3 4.3-4.6"/></g></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
-    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12z"/></symbol>
-    <symbol id="i-tag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12.2V4a1 1 0 0 1 1-1h8.2l8.4 8.4a1.4 1.4 0 0 1 0 2l-7.2 7.2a1.4 1.4 0 0 1-2 0z"/><circle cx="7.8" cy="7.8" r="1.5"/></g></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.3 7.5 9.5 4.4-1.2 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12.2 2.3 2.3 4.3-4.6"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
     <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
-    <symbol id="i-alert" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 2.4 17.5A2 2 0 0 0 4.1 20.5h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4.5M12 17h.01"/></g></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></symbol>
-
-    <!-- service icons -->
-    <symbol id="s-repair" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 6.5a6 6 0 0 0-7.6 7.6L5 21a2.8 2.8 0 0 0 4 4l6.9-6.9a6 6 0 0 0 7.6-7.6l-3.6 3.6-3.3-.7-.7-3.3z"/><path d="M7.4 22.6h.01"/></g></symbol>
-    <symbol id="s-new" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h26"/><path d="M6 15h20v8a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><path d="M16 15v11M11 15v-4m10 4v-4"/><path d="M16 3v4m-2-2h4"/></g></symbol>
-    <symbol id="s-field" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c3-2.5 5-2.5 8 0s5 2.5 8 0 5-2.5 8 0"/><path d="M4 16h24M4 21h24M4 26h24"/><path d="M8 16v.01M14 16v.01M20 16v.01M26 16v.01M11 21v.01M17 21v.01M23 21v.01M8 26v.01M14 26v.01M20 26v.01M26 26v.01" stroke-width="2.6"/></g></symbol>
-    <symbol id="s-aerobic" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="9" width="22" height="18" rx="4"/><circle cx="12" cy="21" r="2"/><circle cx="19" cy="18" r="1.5"/><circle cx="16" cy="13.5" r="1.2"/><circle cx="21.5" cy="23" r="1.2"/><path d="M16 9V4h6"/></g></symbol>
-    <symbol id="s-pump" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="14" width="12" height="13" rx="3"/><path d="M14 14V5h12v5"/><path d="m23 13 3-3 3 3"/><path d="M11.5 19.5h5M11.5 23h5"/><path d="M3 27h26"/></g></symbol>
-    <symbol id="s-riser" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="8" rx="10" ry="3.2"/><path d="M6 8v4.5c0 1.8 4.5 3.2 10 3.2s10-1.4 10-3.2V8"/><path d="M9 15v10c0 1.3 3.1 2.4 7 2.4s7-1.1 7-2.4V15"/><path d="M14 8h4"/></g></symbol>
+    <symbol id="i-calendar" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="22" height="20" rx="3"/><path d="M5 13h22M11 4v6M21 4v6"/><path d="m12 20 3 3 5-6"/></g></symbol>
+    <symbol id="i-search" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="8"/><path d="m20 20 7 7"/><path d="M11 14h6M14 11v6"/></g></symbol>
+    <symbol id="i-wrench" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 6.5a6 6 0 0 0-7.6 7.6L5 21a2.8 2.8 0 0 0 4 4l6.9-6.9a6 6 0 0 0 7.6-7.6l-3.6 3.6-3.3-.7-.7-3.3z"/></g></symbol>
+    <symbol id="i-leaf" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 26c0-11 7-18 20-20 0 13-7 20-18 20"/><path d="M6 26 18 14"/></g></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-g" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A11.9 11.9 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></symbol>
   </defs>
 </svg>
 
-
-<!-- ============ UTILITY BAR ============ -->
-<div class="util" role="note">
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
   <div class="wrap">
-    <div class="util-l">
-      <span><svg><use href="#i-shield"/></svg>Licensed &amp; insured<span class="long">&nbsp;in South Carolina</span></span>
-      <span><svg><use href="#i-pin"/></svg>Locally owned &amp; operated</span>
+    <div>Septic trouble? Call <a href="tel:+15550100123">(555) 010-0123</a></div>
+    <div class="r">
+      <span><svg><use href="#i-shield"/></svg>Licensed &amp; insured</span>
+      <span><svg><use href="#i-pin"/></svg>Locally owned in South Carolina</span>
     </div>
-    <div><span class="hours">Mon–Sat 7am–6pm · Emergency calls answered &nbsp;·&nbsp; </span><a href="tel:+15550100123">(555) 010-0123</a></div>
   </div>
 </div>
 
 <!-- ============ HEADER ============ -->
-<header class="hdr" id="hdr">
+<header class="hdr">
   <div class="wrap">
     <a href="#" class="logo" aria-label="CS Septic &amp; Services home"><img src="assets/img/logo-ink.png" alt="CS Septic &amp; Services" width="720" height="371"></a>
     <nav class="nav" aria-label="Main">
-      <a href="#">Services</a>
-      <a href="#">Drain Fields</a>
-      <a href="#">Aerobic Systems</a>
-      <a href="#">About</a>
-      <a href="#">Reviews</a>
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Services <svg><use href="#i-down"/></svg></a>
+      <a href="#">Areas We Serve</a>
       <a href="#">Contact</a>
     </nav>
-    <div class="hdr-cta">
-      <a class="hdr-phone" href="tel:+15550100123" aria-label="Call (555) 010-0123">
-        <span class="ic"><svg><use href="#i-phone"/></svg></span>
-        <div><small>Call us today</small><b>(555) 010-0123</b></div>
-      </a>
-      <a class="btn btn-ink" href="#estimate">Free Estimate</a>
-    </div>
+    <a class="hdr-phone" href="tel:+15550100123" aria-label="Call (555) 010-0123"><span class="ic"><svg><use href="#i-phone"/></svg></span>(555) 010-0123</a>
     <button class="menu-btn" aria-label="Open menu"><svg><use href="#i-menu"/></svg></button>
   </div>
 </header>
 
 <main>
 <!-- ============ HERO ============ -->
-<section class="hero" style="padding-bottom:0">
+<section class="hero" style="padding:0">
+  <img src="assets/img/hero-tanks.jpg" alt="Excavator on a job site beside precast concrete septic tanks" width="2000" height="1083" fetchpriority="high">
   <div class="wrap">
-    <div class="hero-card">
-      <img src="assets/img/hero-home.jpg" alt="Brick home with a green front lawn in South Carolina" width="2000" height="1333" fetchpriority="high">
-      <div class="hero-in">
-        <span class="tag">South Carolina septic contractor</span>
-        <h1>Septic repair &amp; new systems, <em>done right.</em></h1>
-        <p class="sub">From a backed-up line to a brand-new system and drain field, our local crew handles everything under your yard and leaves it clean when we're done.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-signal btn-lg" href="tel:+15550100123"><svg><use href="#i-phone"/></svg>Call (555) 010-0123</a>
-          <a class="btn btn-ghost btn-lg" href="#estimate">Get a free estimate<svg><use href="#i-arrow"/></svg></a>
+    <div class="hero-l">
+      <a class="g-pill" href="#reviews" aria-label="Rated 5.0 from 120+ Google reviews">
+        <span class="g-ic"><svg><use href="#i-g"/></svg></span>
+        <b>5.0</b>
+        <span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+        <small>120+ Google reviews</small>
+      </a>
+      <h1>South Carolina Septic Repair &amp; <span>New Systems</span> You Can Trust</h1>
+      <p class="sub">Repairs, new installs, drain fields, aerobic systems, pumps, lift stations, risers and lids, handled by a local, licensed crew that shows up fast.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-white btn-lg" href="tel:+15550100123"><span class="ic"><svg><use href="#i-phone"/></svg></span>Call (555) 010-0123</a>
+        <a class="btn btn-green btn-lg" href="#estimate"><span class="ic"><svg><use href="#i-arrow"/></svg></span>Get Free Estimate</a>
+      </div>
+      <div class="hero-trust">
+        <span><i><svg><use href="#i-check"/></svg></i>Licensed &amp; insured</span>
+        <span><i><svg><use href="#i-check"/></svg></i>Locally owned</span>
+        <span><i><svg><use href="#i-check"/></svg></i>Fast response</span>
+      </div>
+    </div>
+
+    <div class="quote" id="estimate">
+      <h2>Request a Free Estimate</h2>
+      <p class="hint">Takes a minute. We'll call you back quickly.</p>
+      <form class="form" id="estForm" novalidate>
+        <div class="field full">
+          <label for="f-svc">What can we help you with?</label>
+          <select id="f-svc" name="service">
+            <option>Septic repair</option>
+            <option>New septic system</option>
+            <option>Drain field</option>
+            <option>Aerobic system</option>
+            <option>Pump / lift station</option>
+            <option>Risers &amp; lids</option>
+            <option>Not sure yet</option>
+          </select>
         </div>
-        <a class="g-reviews" href="#reviews" aria-label="Rated 5.0 out of 5 from over 120 Google reviews">
-          <svg class="g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A11.9 11.9 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
-          <div>
-            <div class="row"><b>5.0</b><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></div>
-            <small>120+ Google reviews</small>
-          </div>
-        </a>
-      </div>
-      <div class="hero-float" aria-hidden="true">
-        <span class="pulse"><svg><use href="#i-phone"/></svg></span>
-        <div><b>A real person answers</b><span>Most calls get a same-day response from our crew.</span></div>
-      </div>
-    </div>
-
-    <div class="trust">
-      <div><span class="ti"><svg><use href="#i-shield"/></svg></span><p><b>Licensed &amp; insured</b><span>Fully licensed septic contractor, insured on every job.</span></p></div>
-      <div><span class="ti"><svg><use href="#i-pin"/></svg></span><p><b>Local to South Carolina</b><span>Owner-operated. We know our soil, our codes, our neighbors.</span></p></div>
-      <div><span class="ti"><svg><use href="#i-bolt"/></svg></span><p><b>Fast response</b><span>Quick call-backs and same-day visits when it can't wait.</span></p></div>
-      <div><span class="ti"><svg><use href="#i-tag"/></svg></span><p><b>Upfront pricing</b><span>You approve the price before we put a shovel in the ground.</span></p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SERVICES ============ -->
-<section id="services">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="l">
-        <span class="tag">Our services</span>
-        <h2>Every part of your septic system, one crew.</h2>
-      </div>
-      <p class="lede">Whether something's failing or you're building new, we diagnose it, explain it in plain English and fix it for good.</p>
-    </div>
-    <div class="svc-grid">
-      <a href="#" class="svc feature rv">
-        <div class="svc-img"><img src="assets/img/svc-repair.jpg" alt="Exposed pipes in an open trench during a repair" width="500" height="333" loading="lazy"><span class="num">01</span></div>
-        <div class="svc-body"><span class="si"><svg><use href="#s-repair"/></svg></span>
-        <h3>Septic Repair</h3>
-        <p>Backups, broken baffles, cracked lines and failed components found fast and fixed right.</p>
-        <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span></div>
-      </a>
-      <a href="#" class="svc rv">
-        <div class="svc-img"><img src="assets/img/svc-new.jpg" alt="Excavator clearing open ground for a new system" width="500" height="333" loading="lazy"><span class="num">02</span></div>
-        <div class="svc-body"><span class="si"><svg><use href="#s-new"/></svg></span>
-        <h3>New Septic Systems</h3>
-        <p>Complete installs for new builds and replacements, from soil evaluation and permits to final inspection.</p>
-        <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span></div>
-      </a>
-      <a href="#" class="svc rv">
-        <div class="svc-img"><img src="assets/img/svc-drainfield.jpg" alt="Worker digging a drain field trench" width="500" height="333" loading="lazy"><span class="num">03</span></div>
-        <div class="svc-body"><span class="si"><svg><use href="#s-field"/></svg></span>
-        <h3>Drain Fields</h3>
-        <p>Soggy yard or sewage smell? We repair, rejuvenate and replace drain fields built to last.</p>
-        <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span></div>
-      </a>
-      <a href="#" class="svc rv">
-        <div class="svc-img"><img src="assets/img/svc-aerobic.jpg" alt="Round aeration treatment tanks seen from above" width="500" height="333" loading="lazy"><span class="num">04</span></div>
-        <div class="svc-body"><span class="si"><svg><use href="#s-aerobic"/></svg></span>
-        <h3>Aerobic Systems</h3>
-        <p>Installation, repair and service for aerobic treatment units, including aerators, alarms and controls.</p>
-        <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span></div>
-      </a>
-      <a href="#" class="svc rv">
-        <div class="svc-img"><img src="assets/img/svc-pump.jpg" alt="Technician servicing an outdoor pump control panel" width="500" height="333" loading="lazy"><span class="num">05</span></div>
-        <div class="svc-body"><span class="si"><svg><use href="#s-pump"/></svg></span>
-        <h3>Pumps &amp; Lift Stations</h3>
-        <p>Effluent pumps, grinder pumps, floats and lift stations, plus quick replacement when an alarm goes off.</p>
-        <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span></div>
-      </a>
-      <a href="#" class="svc rv">
-        <div class="svc-img"><img src="assets/img/svc-riser.jpg" alt="Round access lid set in the ground" width="500" height="333" loading="lazy"><span class="num">06</span></div>
-        <div class="svc-body"><span class="si"><svg><use href="#s-riser"/></svg></span>
-        <h3>Risers &amp; Lids</h3>
-        <p>Bring your tank access to the surface. No more digging up the yard every time it needs service.</p>
-        <span class="more">Learn more <svg><use href="#i-arrow"/></svg></span></div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ WHY US ============ -->
-<section class="why">
-  <div class="wrap why-grid">
-    <div class="why-photo rv">
-      <img src="assets/img/excavator.jpg" alt="Excavator at work on a site with precast concrete tanks" width="1200" height="1269" loading="lazy">
-      <div class="why-stamp"><div><span>100%</span>Licensed<br>&amp; insured</div></div>
-      <div class="why-badge">
-        <div class="big">5.0</div>
-        <div><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><small>Rated by 120+ neighbors<br>on Google</small></div>
-      </div>
-    </div>
-    <div class="why-copy rv">
-      <span class="tag" style="align-self:flex-start">Why CS Septic</span>
-      <h2>Local crew. Straight answers. Clean yards.</h2>
-      <p class="lede">You're not calling a franchise or a call center. You're calling the people who'll actually show up, dig in and stand behind the work.</p>
-      <ul class="checks">
-        <li><span class="ck"><svg><use href="#i-check"/></svg></span><div><b>We show you what we find</b><span>Photos and a plain-English explanation before any work starts.</span></div></li>
-        <li><span class="ck"><svg><use href="#i-check"/></svg></span><div><b>Repair first, replace only if needed</b><span>We won't sell you a new system when a fix will do.</span></div></li>
-        <li><span class="ck"><svg><use href="#i-check"/></svg></span><div><b>Permits &amp; inspections handled</b><span>We take care of the paperwork with the state and county.</span></div></li>
-        <li><span class="ck"><svg><use href="#i-check"/></svg></span><div><b>Your yard put back right</b><span>Backfilled, graded and cleaned up before we leave.</span></div></li>
-      </ul>
-      <div class="why-cta">
-        <a class="btn btn-ink btn-lg" href="#estimate">Schedule a visit<svg><use href="#i-arrow"/></svg></a>
-        <a class="tel" href="tel:+15550100123">(555) 010-0123</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ WARNING SIGNS ============ -->
-<section class="signs">
-  <div class="wrap signs-grid">
-    <div class="rv">
-      <span class="tag">Know the warning signs</span>
-      <h2>Is your septic trying to tell you something?</h2>
-      <p class="lede">Small problems underground turn into big ones fast. If you're seeing any of these, give us a call before it becomes a backup.</p>
-      <div class="sign-list">
-        <div><svg><use href="#i-alert"/></svg>Slow drains or toilets</div>
-        <div><svg><use href="#i-alert"/></svg>Gurgling pipes</div>
-        <div><svg><use href="#i-alert"/></svg>Sewage smell in the yard</div>
-        <div><svg><use href="#i-alert"/></svg>Soggy or extra-green grass</div>
-        <div><svg><use href="#i-alert"/></svg>Water backing up inside</div>
-        <div><svg><use href="#i-alert"/></svg>Pump or system alarm going off</div>
-      </div>
-    </div>
-    <aside class="call-card rv" aria-label="Call CS Septic">
-      <div class="cc-img"><img src="assets/img/cc-crew.jpg" alt="Crew working on a residential street" loading="lazy"></div>
-      <span class="display">Don't wait for a backup.</span>
-      <p>Call now and talk to someone who can actually help. We'll tell you what's likely going on and how fast we can get there.</p>
-      <a class="num" href="tel:+15550100123"><svg><use href="#i-phone"/></svg>(555) 010-0123</a>
-      <a class="btn btn-ink" href="tel:+15550100123">Call for fast service<svg><use href="#i-arrow"/></svg></a>
-      <div class="meta">
-        <span><svg><use href="#i-clock"/></svg>Fast response</span>
-        <span><svg><use href="#i-shield"/></svg>Licensed &amp; insured</span>
-      </div>
-    </aside>
-  </div>
-</section>
-
-<!-- ============ PROCESS ============ -->
-<section id="process">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="l">
-        <span class="tag">How it works</span>
-        <h2>Simple from the first call.</h2>
-      </div>
-      <p class="lede">No runaround and no surprise invoices. Here's what working with us looks like.</p>
-    </div>
-    <div class="steps">
-      <div class="step rv"><div class="step-img"><img src="assets/img/step-call.jpg" alt="Friendly technician holding a toolbox and wrenches" loading="lazy"></div><span class="st">Step one</span><h3>Call or request an estimate</h3><p>Tell us what's going on. We'll ask a few quick questions and get you on the schedule.</p><div class="bar"><i></i></div></div>
-      <div class="step rv"><div class="step-img"><img src="assets/img/step-inspect.jpg" alt="Crew member working at an excavated tank opening" loading="lazy"></div><span class="st">Step two</span><h3>We inspect &amp; quote upfront</h3><p>We find the real problem, show you what we see and give you a clear price before work begins.</p><div class="bar"><i></i></div></div>
-      <div class="step rv"><div class="step-img"><img src="assets/img/brick-home.jpg" alt="Brick home with a clean, finished front lawn" loading="lazy"></div><span class="st">Step three</span><h3>We fix it &amp; clean up</h3><p>The job gets done right, inspected where required, and your yard is left the way we found it.</p><div class="bar"><i></i></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ REVIEWS ============ -->
-<section class="reviews" id="reviews">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="l">
-        <span class="tag">Reviews</span>
-        <h2>Neighbors who'd call us again.</h2>
-      </div>
-      <a class="rev-summary" href="#" aria-label="5.0 rating from 120+ Google reviews">
-        <svg class="g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A11.9 11.9 0 0 1 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
-        <div><b>5.0</b> <span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><small>120+ Google reviews</small></div>
-      </a>
-    </div>
-    <!-- Placeholder reviews: replace with real Google reviews from the client's profile before launch -->
-    <div class="rev-grid">
-      <figure class="rev rv" style="margin:0">
-        <div class="top"><span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span class="ph">Sample review</span></div>
-        <blockquote>“Placeholder for a real Google review about a septic repair: how fast they showed up, how clearly the problem was explained, and how clean the yard was afterward.”</blockquote>
-        <figcaption class="who"><span class="av">A</span><div><b>Customer name</b><span>Septic repair · Google</span></div></figcaption>
-      </figure>
-      <figure class="rev rv" style="margin:0">
-        <div class="top"><span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span class="ph">Sample review</span></div>
-        <blockquote>“Placeholder for a real Google review about a new system or drain field install: permits handled, fair upfront price, and work finished when promised.”</blockquote>
-        <figcaption class="who"><span class="av">B</span><div><b>Customer name</b><span>New system · Google</span></div></figcaption>
-      </figure>
-      <figure class="rev rv" style="margin:0">
-        <div class="top"><span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span class="ph">Sample review</span></div>
-        <blockquote>“Placeholder for a real Google review about an emergency call: a pump or alarm issue, a quick response, and a crew that was easy to work with.”</blockquote>
-        <figcaption class="who"><span class="av">C</span><div><b>Customer name</b><span>Lift station · Google</span></div></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ESTIMATE FORM ============ -->
-<section id="estimate">
-  <div class="wrap">
-    <div class="est-card rv">
-      <div class="est-l">
-        <span class="tag">Free estimate</span>
-        <h2>Tell us what's going on.</h2>
-        <p>Takes about a minute. We'll call you back quickly to talk it through and set up a time to take a look.</p>
-        <ul>
-          <li><svg><use href="#i-check"/></svg>No-pressure, upfront quote</li>
-          <li><svg><use href="#i-check"/></svg>Licensed &amp; insured crew</li>
-          <li><svg><use href="#i-check"/></svg>Locally owned in South Carolina</li>
-        </ul>
-        <div class="or">
-          <small>Rather talk now?</small>
-          <a href="tel:+15550100123">(555) 010-0123</a>
+        <div class="field"><label for="f-name">Your name <i>*</i></label><input id="f-name" name="name" autocomplete="name" placeholder="Jane Smith" required></div>
+        <div class="field"><label for="f-phone">Phone number <i>*</i></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-5555" required></div>
+        <div class="field full"><label for="f-addr">Property address or ZIP <i>*</i></label><input id="f-addr" name="address" autocomplete="street-address" placeholder="123 Oak St or 29XXX" required></div>
+        <div class="field full"><label for="f-notes">Tell us what's going on</label><textarea id="f-notes" name="notes" placeholder="e.g. Slow drains and a wet spot over the tank."></textarea></div>
+        <div class="form-foot">
+          <small>No spam. We'll never share your info.</small>
+          <button class="btn btn-green" type="submit"><span class="ic"><svg><use href="#i-arrow"/></svg></span>Get My Estimate</button>
         </div>
-      </div>
-      <form class="est-form" id="estForm" novalidate>
-        <h3>Request your free estimate</h3>
-        <p class="hint">All fields except the notes are required.</p>
-        <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" placeholder="Jane Smith" required></div>
-        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-5555" required></div>
-        <div class="field full"><label for="f-addr">Property address or ZIP</label><input id="f-addr" name="address" autocomplete="street-address" placeholder="123 Oak St or 29XXX" required></div>
-        <fieldset class="field full" style="border:0;padding:0;margin:0">
-          <legend style="font-size:14px;font-weight:700;margin-bottom:9px;padding:0">What do you need help with?</legend>
-          <div class="chips">
-            <label><input type="radio" name="svc" value="repair" checked><span>Septic repair</span></label>
-            <label><input type="radio" name="svc" value="new"><span>New system</span></label>
-            <label><input type="radio" name="svc" value="drain"><span>Drain field</span></label>
-            <label><input type="radio" name="svc" value="aerobic"><span>Aerobic system</span></label>
-            <label><input type="radio" name="svc" value="pump"><span>Pump / lift station</span></label>
-            <label><input type="radio" name="svc" value="riser"><span>Risers &amp; lids</span></label>
-            <label><input type="radio" name="svc" value="unsure"><span>Not sure</span></label>
-          </div>
-        </fieldset>
-        <div class="field full"><label for="f-notes">Anything we should know? <span style="color:var(--muted);font-weight:500">(optional)</span></label><textarea id="f-notes" name="notes" placeholder="e.g. Toilets are slow and there's a wet spot over the tank."></textarea></div>
-        <div class="submit">
-          <button class="btn btn-signal btn-lg" type="submit">Request my estimate<svg><use href="#i-arrow"/></svg></button>
-          <small>We'll never share your info.</small>
-        </div>
-        <div class="thanks" role="status" aria-live="polite">Thanks! We got your request and will call you back shortly. Need us sooner? Call <a href="tel:+15550100123" style="text-decoration:underline">(555) 010-0123</a>.</div>
+        <div class="thanks" role="status" aria-live="polite">Thanks! We got your request and will call you back shortly. Need us sooner? Call <a href="tel:+15550100123"><u>(555) 010-0123</u></a>.</div>
       </form>
     </div>
   </div>
 </section>
 
-<!-- ============ FINAL CTA ============ -->
-<section class="final">
+<!-- ============ ABOUT ============ -->
+<section class="about">
   <div class="wrap">
-    <div class="final-card rv">
-      <img src="assets/img/dusk-home.jpg" alt="" width="2000" height="1333" loading="lazy">
-      <span class="tag">Ready when you are</span>
-      <h2>Septic trouble doesn't wait. Neither do we.</h2>
-      <p>One call gets you a local, licensed crew that'll show up, find the problem and fix it right.</p>
-      <div class="ctas">
-        <a class="btn btn-signal btn-lg" href="tel:+15550100123"><svg><use href="#i-phone"/></svg>Call (555) 010-0123</a>
-        <a class="btn btn-ghost btn-lg" href="#estimate">Get a free estimate</a>
+    <div class="collage rv">
+      <img class="a" src="assets/img/svc-new.jpg" alt="Excavator preparing ground for a new septic system" loading="lazy">
+      <img class="b" src="assets/img/cc-crew.jpg" alt="Crew working together on a residential job" loading="lazy">
+      <div class="seal" aria-hidden="true">
+        <svg class="ring" viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text fill="#fff" font-family="Archivo, sans-serif" font-size="12.5" font-weight="700" letter-spacing="3.2"><textPath href="#circ">LICENSED • INSURED • LOCALLY OWNED • </textPath></text></svg>
+        <span class="core"><svg><use href="#i-shield"/></svg></span>
       </div>
+    </div>
+    <div class="about-copy rv">
+      <span class="crumb"><b>CS Septic</b>About Us <svg><use href="#i-down"/></svg></span>
+      <h2>A Local Septic Crew That Does It Right the First Time</h2>
+      <p>CS Septic &amp; Services is a locally owned septic contractor serving South Carolina homeowners. We find the real problem, explain it in plain English and fix it so it stays fixed. Then we put your yard back the way we found it.</p>
+      <ul class="checks">
+        <li><span class="ck"><svg><use href="#i-check"/></svg></span><p><b>Licensed &amp; insured:</b> fully licensed for septic work in South Carolina and insured on every job.</p></li>
+        <li><span class="ck"><svg><use href="#i-check"/></svg></span><p><b>Local, not a call center:</b> you talk to the people who actually show up and do the work.</p></li>
+        <li><span class="ck"><svg><use href="#i-check"/></svg></span><p><b>Fast response:</b> quick call-backs and same-day visits when it can't wait.</p></li>
+      </ul>
+      <a class="btn btn-green" href="#estimate"><span class="ic"><svg><use href="#i-arrow"/></svg></span>Get a Free Estimate</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="mint" id="services">
+  <div class="wrap">
+    <div class="sec-title rv">
+      <span class="crumb"><b>CS Septic</b>Our Services <svg><use href="#i-down"/></svg></span>
+      <h2>Complete Septic System Services</h2>
+    </div>
+    <div class="svc-grid">
+      <a href="#" class="tile rv"><img src="assets/img/svc-repair.jpg" alt="" loading="lazy"><div class="in"><h3>Septic Repair</h3><p>Backups, broken baffles, cracked lines and failed parts found fast and fixed right.</p></div></a>
+      <a href="#" class="tile rv"><img src="assets/img/svc-new.jpg" alt="" loading="lazy"><div class="in"><h3>New Septic Systems</h3><p>Complete installs for new builds and replacements, from permits to final inspection.</p></div></a>
+      <a href="#" class="tile rv"><img src="assets/img/svc-drainfield.jpg" alt="" loading="lazy"><div class="in"><h3>Drain Fields</h3><p>Soggy yard or sewage smell? We repair and replace drain fields built to last.</p></div></a>
+      <a href="#" class="tile rv"><img src="assets/img/svc-aerobic.jpg" alt="" loading="lazy"><div class="in"><h3>Aerobic Systems</h3><p>Install, repair and service of aerobic units, including aerators, alarms and controls.</p></div></a>
+      <a href="#" class="tile rv"><img src="assets/img/svc-pump.jpg" alt="" loading="lazy"><div class="in"><h3>Pumps &amp; Lift Stations</h3><p>Effluent and grinder pumps, floats, panels and lift stations, replaced fast when an alarm goes off.</p></div></a>
+      <a href="#" class="tile rv"><img src="assets/img/svc-riser.jpg" alt="" loading="lazy"><div class="in"><h3>Risers &amp; Lids</h3><p>Bring tank access up to ground level, so there's no more digging up the yard for service.</p></div></a>
+    </div>
+    <div class="center"><a class="btn btn-green" href="tel:+15550100123"><span class="ic"><svg><use href="#i-phone"/></svg></span>Call (555) 010-0123</a></div>
+  </div>
+</section>
+
+<!-- ============ WHY US (bento) ============ -->
+<section>
+  <div class="wrap">
+    <div class="sec-title rv">
+      <span class="crumb"><b>CS Septic</b>Why Choose Us <svg><use href="#i-down"/></svg></span>
+      <h2>Trusted by Homeowners<br>Across South Carolina</h2>
+    </div>
+    <div class="bento">
+      <div class="card tall rv">
+        <div>
+          <div class="big">100<span>%</span></div>
+          <p class="lbl">Licensed &amp; insured</p>
+          <p>Fully licensed septic contractor and insured on every job, big or small.</p>
+        </div>
+        <div>
+          <div class="logo-plate"><img src="assets/img/logo-ink.png" alt="CS Septic &amp; Services logo" loading="lazy"></div>
+          <div class="plate-cap">Locally owned &amp; operated</div>
+        </div>
+      </div>
+      <div class="card rv">
+        <div class="gstars"><svg class="g"><use href="#i-g"/></svg><span class="stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></div>
+        <div class="big">5.0<span>★</span></div>
+        <p class="lbl">120+ Google reviews</p>
+        <p class="push">Neighbors rate us for showing up on time, explaining the problem and cleaning up after.</p>
+      </div>
+      <div class="ph rv"><img src="assets/img/step-inspect.jpg" alt="Crew member at an open tank excavation" loading="lazy"></div>
+      <div class="ph rv"><img src="assets/img/svc-pump.jpg" alt="Technician servicing a pump control panel" loading="lazy"></div>
+      <div class="card rv">
+        <div class="big">Same<span>-day</span></div>
+        <p class="lbl">Fast response</p>
+        <p class="push">Septic problems don't wait, and neither do we. Most calls get a quick call-back and a same-day visit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="mint">
+  <div class="wrap">
+    <div class="proc-head rv">
+      <div class="l">
+        <span class="crumb"><b>CS Septic</b>Our Simple 4-Step Process <svg><use href="#i-down"/></svg></span>
+        <h2>How We Keep Your<br>Septic System Running</h2>
+      </div>
+      <a class="btn btn-green" href="tel:+15550100123"><span class="ic"><svg><use href="#i-phone"/></svg></span>(555) 010-0123</a>
+    </div>
+    <div class="steps rv">
+      <svg class="line" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true"><path d="M125 79 H250 V39 H375 H500 V79 H625 H750 V39 H875" fill="none" stroke="#9fcf8a" stroke-width="2" stroke-dasharray="6 7" vector-effect="non-scaling-stroke"/></svg>
+      <div class="step"><div class="orb"><b>1</b><svg><use href="#i-calendar"/></svg></div><h3>Call or Book Online</h3><p>Call us or send the form. We'll ask a few quick questions and get you on the schedule.</p></div>
+      <div class="step on"><div class="orb"><b>2</b><svg><use href="#i-search"/></svg></div><h3>Inspect &amp; Quote</h3><p>We find the real problem, show you what we see and give you a clear price upfront.</p></div>
+      <div class="step"><div class="orb"><b>3</b><svg><use href="#i-wrench"/></svg></div><h3>Repair or Install</h3><p>The job gets done right, permitted and inspected where required.</p></div>
+      <div class="step"><div class="orb"><b>4</b><svg><use href="#i-leaf"/></svg></div><h3>Clean Up &amp; Tips</h3><p>We put your yard back and leave simple tips to keep your system healthy.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA ============ -->
+<!-- Placeholder towns (843 area): confirm the client's real service area before launch -->
+<section class="area">
+  <div class="area-map" aria-hidden="true">
+    <svg viewBox="-10 -10 620 500">
+      <defs>
+        <pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.7" fill="#5aa83a" opacity=".55"/></pattern>
+        <clipPath id="sc"><path d="M6.1,80.9 L35.5,36.8 L75.9,26.5 L171.4,8.8 L289.0,14.7 L302.4,22.1 L320.8,45.6 L318.4,63.2 L455.5,66.2 L595.1,205.8 L538.8,257.3 L514.3,301.4 L465.3,345.5 L416.3,374.9 L367.3,404.3 L330.6,433.7 L306.1,463.1 L281.6,470.4 L278.0,463.1 L244.9,389.6 L220.4,330.8 L183.7,286.7 L146.9,242.6 L98.0,191.1 L61.2,125.0 L36.7,95.6 Z"/></clipPath>
+      </defs>
+      <path d="M6.1,80.9 L35.5,36.8 L75.9,26.5 L171.4,8.8 L289.0,14.7 L302.4,22.1 L320.8,45.6 L318.4,63.2 L455.5,66.2 L595.1,205.8 L538.8,257.3 L514.3,301.4 L465.3,345.5 L416.3,374.9 L367.3,404.3 L330.6,433.7 L306.1,463.1 L281.6,470.4 L278.0,463.1 L244.9,389.6 L220.4,330.8 L183.7,286.7 L146.9,242.6 L98.0,191.1 L61.2,125.0 L36.7,95.6 Z" fill="#1d3024" stroke="#5aa83a" stroke-width="2" stroke-linejoin="round"/>
+      <rect x="0" y="0" width="600" height="480" fill="url(#dots)" clip-path="url(#sc)"/>
+      <text x="70" y="150" fill="#a9c7b0" font-family="Archivo, sans-serif" font-size="24" font-weight="800" letter-spacing="5" opacity=".55">SOUTH CAROLINA</text>
+      <g fill="#fff" font-family="Figtree, sans-serif" font-size="13" font-weight="700">
+        <g transform="translate(552,229)"><circle r="16" fill="#5aa83a" opacity=".3"/><circle r="6" fill="#8fd16b" stroke="#fff" stroke-width="2"/><text x="-4" y="30" text-anchor="end">Myrtle Beach</text></g>
+        <g transform="translate(532,207)"><circle r="5" fill="#8fd16b" stroke="#fff" stroke-width="2"/><text x="-10" y="-8" text-anchor="end">Conway</text></g>
+        <g transform="translate(446,154)"><circle r="5" fill="#8fd16b" stroke="#fff" stroke-width="2"/><text x="-10" y="-8" text-anchor="end">Florence</text></g>
+        <g transform="translate(503,276)"><circle r="5" fill="#8fd16b" stroke="#fff" stroke-width="2"/><text x="-10" y="4" text-anchor="end">Georgetown</text></g>
+        <g transform="translate(425,363)"><circle r="5" fill="#8fd16b" stroke="#fff" stroke-width="2"/><text x="10" y="16">Charleston</text></g>
+        <g transform="translate(394,328)"><circle r="5" fill="#8fd16b" stroke="#fff" stroke-width="2"/><text x="-10" y="4" text-anchor="end">Summerville</text></g>
+      </g>
+    </svg>
+  </div>
+  <div class="wrap">
+    <div class="area-bottom">
+      <div class="area-card rv">
+        <h2>Our Service Areas</h2>
+        <div class="chips">
+          <span>Myrtle Beach</span><span>Conway</span>
+          <span>Florence</span><span>Georgetown</span>
+          <span>Charleston</span><span>Summerville</span>
+          <span class="wide">&amp; surrounding communities</span>
+        </div>
+        <a class="btn btn-green" href="tel:+15550100123"><span class="ic"><svg><use href="#i-phone"/></svg></span>Not sure? Call (555) 010-0123</a>
+      </div>
+      <div class="r rv">
+        <span class="crumb"><b>CS Septic</b>Areas We Serve <svg><use href="#i-down"/></svg></span>
+        <h2>Proudly Serving Our Local Communities</h2>
+        <p>We're local, so we know South Carolina's soils, water tables and county permitting. That means faster scheduling and systems built for where you live.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<!-- Placeholder reviews: replace with real Google reviews from the client's profile before launch -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-title rv">
+      <span class="crumb"><b>CS Septic</b>Testimonials <svg><use href="#i-down"/></svg></span>
+      <h2>What Our Customers Say<br>About Our Septic Services</h2>
+    </div>
+    <div class="rev-grid">
+      <figure class="rev rv">
+        <span class="tagph">Sample review</span>
+        <span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+        <blockquote>“Placeholder for a real Google review about a septic repair: how fast they showed up, how clearly the problem was explained and how clean the yard was afterward.”</blockquote>
+        <figcaption class="who"><span class="av">A</span><div><b>Customer name</b><span>Septic repair</span></div><svg class="g"><use href="#i-g"/></svg></figcaption>
+      </figure>
+      <figure class="rev rv">
+        <span class="tagph">Sample review</span>
+        <span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+        <blockquote>“Placeholder for a real Google review about a new system or drain field: permits handled, a fair upfront price and work finished when promised.”</blockquote>
+        <figcaption class="who"><span class="av">B</span><div><b>Customer name</b><span>New septic system</span></div><svg class="g"><use href="#i-g"/></svg></figcaption>
+      </figure>
+      <figure class="rev rv">
+        <span class="tagph">Sample review</span>
+        <span class="stars" aria-label="5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+        <blockquote>“Placeholder for a real Google review about an urgent call: a pump or alarm issue, a quick response and a crew that was easy to work with.”</blockquote>
+        <figcaption class="who"><span class="av">C</span><div><b>Customer name</b><span>Lift station</span></div><svg class="g"><use href="#i-g"/></svg></figcaption>
+      </figure>
+    </div>
+    <div class="rev-sum rv"><svg class="g"><use href="#i-g"/></svg><b>5.0</b><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>· 120+ Google reviews</div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="mint faq">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="crumb"><b>CS Septic</b>FAQ <svg><use href="#i-down"/></svg></span>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-img rv">
+        <img src="assets/img/svc-drainfield.jpg" alt="Worker digging a trench for drain field repair" loading="lazy">
+        <a class="call" href="tel:+15550100123"><span class="ic"><svg><use href="#i-phone"/></svg></span><span><small>Still have questions? Call us</small><b>(555) 010-0123</b></span></a>
+      </div>
+      <div class="acc rv">
+        <details><summary>How do I know my septic system needs repair?<i><svg><use href="#i-down"/></svg></i></summary><div class="ans">Slow drains, gurgling pipes, sewage smells in the yard, soggy or extra-green grass over the drain field, or water backing up inside are all signs. If you notice any of them, call before it turns into a backup.</div></details>
+        <details open><summary>How long does a new septic system install take?<i><svg><use href="#i-down"/></svg></i></summary><div class="ans">Most residential installs take a few days of work once the permit is approved. We handle the soil evaluation, permitting and inspection, and give you a clear timeline before we start.</div></details>
+        <details><summary>What's the difference between a conventional and an aerobic system?<i><svg><use href="#i-down"/></svg></i></summary><div class="ans">A conventional system relies on a tank and a drain field. An aerobic system adds air to break waste down more completely, which helps on small lots or poor soils, but its aerator and controls need regular service.</div></details>
+        <details><summary>My pump or lift station alarm is going off. What should I do?<i><svg><use href="#i-down"/></svg></i></summary><div class="ans">Cut back on water use right away and give us a call. The alarm usually means the pump, float or control panel needs attention, and catching it early prevents a backup.</div></details>
+        <details><summary>Why should I add risers and lids?<i><svg><use href="#i-down"/></svg></i></summary><div class="ans">Risers bring your tank access up to ground level, so future inspections and service are quicker and cheaper, with no digging up the yard every time.</div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="cta">
+  <img src="assets/img/hero-home.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <div class="rv">
+      <h2>Get Reliable Septic Service When You Need It</h2>
+      <p>Don't let septic problems disrupt your home. Our licensed, local crew is ready with fast, reliable repairs and installs.</p>
+    </div>
+    <div class="btns rv">
+      <a class="btn btn-green btn-lg" href="#estimate"><span class="ic"><svg><use href="#i-arrow"/></svg></span>Get Free Estimate</a>
+      <a class="btn btn-white btn-lg" href="tel:+15550100123"><span class="ic"><svg><use href="#i-phone"/></svg></span>(555) 010-0123</a>
     </div>
   </div>
 </section>
@@ -693,72 +657,59 @@ footer{background:var(--ink);color:#bdbdbd;padding:80px 0 0;font-size:15.5px}
 <!-- ============ FOOTER ============ -->
 <footer>
   <div class="wrap">
-    <div class="ft-grid">
+    <div class="ft">
       <div>
-        <img src="assets/img/logo-white.png" alt="CS Septic &amp; Services" width="720" height="371" loading="lazy">
-        <p>Septic repair, new systems, drain fields and more for homeowners across South Carolina. Locally owned and operated.</p>
-        <div class="ft-badges"><span>Licensed</span><span>Insured</span><span>Locally owned</span></div>
+        <a href="#" class="logo"><img src="assets/img/logo-ink.png" alt="CS Septic &amp; Services" loading="lazy"></a>
+        <p>Septic repair, new systems, drain fields, aerobic systems, pumps, lift stations, risers and lids for South Carolina homeowners. Licensed, insured and locally owned.</p>
+        <div class="social"><a href="#" aria-label="Google reviews"><svg><use href="#i-star"/></svg></a><a href="#" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a><a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a></div>
       </div>
       <div>
-        <h4>Services</h4>
-        <ul>
-          <li><a href="#">Septic Repair</a></li>
-          <li><a href="#">New Septic Systems</a></li>
-          <li><a href="#">Drain Fields</a></li>
-          <li><a href="#">Aerobic Systems</a></li>
-          <li><a href="#">Pumps &amp; Lift Stations</a></li>
-          <li><a href="#">Risers &amp; Lids</a></li>
+        <h4>Quick Links</h4>
+        <ul><li><a href="#">Home</a></li><li><a href="#">About</a></li><li><a href="#">Services</a></li><li><a href="#">How We Work</a></li><li><a href="#">Service Areas</a></li><li><a href="#">Contact Us</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <ul class="ci">
+          <li><svg><use href="#i-phone"/></svg><a href="tel:+15550100123"><b>(555) 010-0123</b></a></li>
+          <li><svg><use href="#i-clock"/></svg>Mon–Sat, 7am–6pm</li>
+          <li><svg><use href="#i-pin"/></svg>Serving South Carolina</li>
+          <li><svg><use href="#i-shield"/></svg>Licensed &amp; insured</li>
         </ul>
       </div>
       <div>
-        <h4>Company</h4>
-        <ul>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Reviews</a></li>
-          <li><a href="#">Service Area</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Get in touch</h4>
-        <a class="ft-phone" href="tel:+15550100123">(555) 010-0123</a>
-        <ul>
-          <li>Mon–Sat, 7am–6pm</li>
-          <li>Emergency calls answered</li>
-          <li>Serving South Carolina</li>
-        </ul>
+        <h4>Recent Work</h4>
+        <div class="work">
+          <img src="assets/img/svc-repair.jpg" alt="" loading="lazy"><img src="assets/img/svc-new.jpg" alt="" loading="lazy"><img src="assets/img/step-inspect.jpg" alt="" loading="lazy">
+          <img src="assets/img/svc-drainfield.jpg" alt="" loading="lazy"><img src="assets/img/svc-pump.jpg" alt="" loading="lazy"><img src="assets/img/cc-crew.jpg" alt="" loading="lazy">
+        </div>
       </div>
     </div>
-    <div class="ft-bot">
-      <span>© 2026 CS Septic &amp; Services. All rights reserved.</span>
-      <span>Licensed &amp; insured septic contractor · South Carolina</span>
-    </div>
+    <div class="ft-bot"><span>© 2026 CS Septic &amp; Services. All rights reserved.</span><span><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></span></div>
   </div>
 </footer>
 
-<!-- mobile sticky call bar -->
 <div class="mbar">
-  <a class="btn btn-signal" href="tel:+15550100123"><svg><use href="#i-phone"/></svg>Call now</a>
-  <a class="btn btn-ghost" href="#estimate">Free estimate</a>
+  <a class="btn btn-green" href="tel:+15550100123"><span class="ic"><svg><use href="#i-phone"/></svg></span>Call Now</a>
+  <a class="btn btn-ink" href="#estimate"><span class="ic"><svg><use href="#i-arrow"/></svg></span>Estimate</a>
 </div>
 
 <script>
-  // header border on scroll
-  const hdr=document.getElementById('hdr');
-  const onScroll=()=>hdr.classList.toggle('scrolled',scrollY>8);
-  addEventListener('scroll',onScroll,{passive:true});onScroll();
-
   // reveal on scroll
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(el.parentElement.classList.contains('svc-grid')||el.parentElement.classList.contains('steps')||el.parentElement.classList.contains('rev-grid'))?((Array.from(el.parentElement.children).indexOf(el)%3)*80)+'ms':'0ms';io.observe(el)});
+  document.querySelectorAll('.rv').forEach(el=>{const p=el.parentElement;if(p.matches('.svc-grid,.rev-grid,.bento'))el.style.transitionDelay=([...p.children].indexOf(el)%3)*80+'ms';io.observe(el)});
 
-  // demo form: no backend, just confirm
+  // FAQ: one open at a time
+  const items=document.querySelectorAll('.acc details');
+  items.forEach(d=>d.addEventListener('toggle',()=>{if(d.open)items.forEach(o=>{if(o!==d)o.open=false})}));
+
+  // demo form: no backend
   const f=document.getElementById('estForm');
   f.addEventListener('submit',e=>{
     e.preventDefault();
-    const bad=[...f.querySelectorAll('[required]')].filter(i=>!i.value.trim());
-    f.querySelectorAll('[required]').forEach(i=>i.style.borderColor=bad.includes(i)?'#c62828':'');
-    if(bad.length){bad[0].focus();return}
+    const req=[...f.querySelectorAll('[required]')];
+    req.forEach(i=>i.classList.toggle('bad',!i.value.trim()));
+    const bad=req.find(i=>!i.value.trim());
+    if(bad){bad.focus();return}
     f.classList.add('sent');
     f.querySelector('button[type=submit]').disabled=true;
   });
