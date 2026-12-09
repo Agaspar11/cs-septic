@@ -103,7 +103,7 @@ p{margin:0}
 .g-pill .g-ic{width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center}
 .g-pill .g-ic svg{width:21px;height:21px}
 .g-pill b{font:800 17px/1 var(--display);color:#fff}
-.g-pill small{font-size:14px;font-weight:600;color:#e3e7ea}
+.g-pill small{font-size:14px;font-weight:600;color:#e3e7ea;white-space:nowrap}
 .stars{display:inline-flex;gap:2px;color:var(--star)}
 .stars svg{width:16px;height:16px}
 .hero h1{color:#fff;font-size:clamp(38px,4.7vw,60px);font-weight:800;line-height:1.06}
@@ -115,7 +115,7 @@ p{margin:0}
 .hero-trust i{width:22px;height:22px;border-radius:50%;background:var(--brand);display:grid;place-items:center}
 .hero-trust i svg{width:12px;height:12px;color:#fff}
 
-.quote{background:#fff;color:var(--text);border-radius:20px;padding:32px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);scroll-margin-top:110px;border-top:5px solid var(--brand)}
+.quote{background:#fff;color:var(--text);border-radius:20px;padding:32px;box-shadow:0 30px 60px -20px rgba(0,0,0,.55);scroll-margin-top:110px}
 .quote h2{font-size:26px;margin-bottom:4px}
 .quote .hint{font-size:14.5px;color:var(--muted);margin-bottom:20px;display:flex;align-items:center;gap:8px}
 .quote .hint svg{width:16px;height:16px;color:var(--brand)}
@@ -174,7 +174,7 @@ section{padding:110px 0}
 /* why (bento) */
 .bento{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .card{position:relative;background:var(--mist);border-radius:18px;padding:30px;display:flex;flex-direction:column;gap:10px;min-height:270px;overflow:hidden;isolation:isolate}
-.card .big{font:800 48px/1 var(--display);color:var(--ink);letter-spacing:-.03em}
+.card .big{font:800 clamp(40px,11vw,48px)/1 var(--display);white-space:nowrap;color:var(--ink);letter-spacing:-.03em}
 .card .big span{color:var(--brand)}
 .card .lbl{font-weight:700;color:var(--ink)}
 .card p{color:var(--muted);font-size:15.5px}
@@ -190,7 +190,7 @@ section{padding:110px 0}
 .logo-plate{background:#fff;border-radius:14px;padding:24px 22px;display:grid;place-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
 .logo-plate img{width:100%;max-width:230px}
 .plate-cap{margin-top:10px;background:var(--brand);color:#fff;border-radius:10px;padding:11px 14px;font:700 12.5px/1.2 var(--display);letter-spacing:.12em;text-transform:uppercase;text-align:center}
-.ph{border-radius:18px;overflow:hidden;min-height:270px}
+.ph{border-radius:18px;overflow:hidden;min-height:270px;background:var(--silver-l)}
 .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
 .ph:hover img{transform:scale(1.05)}
 .gstars{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:6px 12px 6px 6px;align-self:flex-start}
@@ -211,8 +211,9 @@ section{padding:110px 0}
 
 /* service area */
 .area{padding:0;background:var(--mist)}
-.area-map{position:relative;height:540px;scroll-margin-top:72px;background:radial-gradient(ellipse at 70% 50%,#243040 0%,var(--steel) 60%);overflow:hidden}
-.area-map>svg{position:absolute;right:6%;top:50%;transform:translateY(-50%);height:90%;width:auto;overflow:visible}
+.area-map{position:relative;min-height:600px;display:flex;align-items:center;padding:64px 0;background:radial-gradient(ellipse at 70% 50%,#243040 0%,var(--steel) 60%);overflow:hidden}
+.map-stage{position:absolute;inset:0;overflow:hidden;scroll-margin-top:72px}
+.map-stage>svg{position:absolute;right:max(3%,calc((100% - var(--wrap))/2));top:50%;transform:translateY(-50%);height:88%;max-width:62%;width:auto;overflow:visible}
 #mapg{transition:transform 1s var(--ease);transform-origin:0 0}
 .pin{cursor:pointer}
 .pin .dot{fill:#c9d4e0;stroke:#fff;stroke-width:2;transition:fill .3s,r .3s}
@@ -223,12 +224,14 @@ section{padding:110px 0}
 .pin.on text{fill:#fff;font-size:15px}
 @keyframes halo{from{r:8;opacity:.75}to{r:34;opacity:0}}
 .zoomed .pin:not(.on) text{opacity:0}
-.map-hud{position:absolute;right:24px;bottom:22px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:6px 16px 6px 6px;color:#fff;font-size:14px;font-weight:600;opacity:0;transform:translateY(8px);transition:.4s var(--ease)}
+.map-hud{position:absolute;right:max(24px,calc((100% - var(--wrap))/2 + 24px));bottom:22px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:6px 16px 6px 6px;color:#fff;font-size:14px;font-weight:600;opacity:0;transform:translateY(8px);transition:.4s var(--ease)}
 .map-hud.show{opacity:1;transform:none}
 .map-hud i{width:30px;height:30px;border-radius:50%;background:var(--brand);display:grid;place-items:center}
 .map-hud i svg{width:15px;height:15px}
-.area-bottom{display:grid;grid-template-columns:440px 1fr;gap:40px;padding-bottom:90px;align-items:start}
-.area-card{position:relative;margin-top:-430px;background:#fff;border-radius:20px;padding:30px 28px 28px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5);z-index:2}
+.area-in{position:relative;z-index:2;width:100%;pointer-events:none}
+.area-in>*{pointer-events:auto}
+.area-bottom{padding-top:56px;padding-bottom:90px}
+.area-card{position:relative;width:440px;max-width:100%;background:#fff;border-radius:20px;padding:30px 28px 28px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5);z-index:2}
 .area-card h2{font-size:30px;text-align:center;margin-bottom:6px}
 .area-card .hint{text-align:center;color:var(--muted);font-size:14.5px;margin-bottom:18px}
 .towns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
@@ -241,7 +244,7 @@ section{padding:110px 0}
 .town.all{grid-column:1/-1;background:#fff;border-color:var(--line);color:var(--muted)}
 .town.all svg{color:var(--muted)}
 .area-card .btn{width:100%;justify-content:center;margin-top:6px}
-.area-panel{grid-column:1/-1;position:relative;isolation:isolate;overflow:hidden;border-radius:20px;margin-top:0;padding:48px 44px;min-height:360px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;gap:14px}
+.area-panel{position:relative;isolation:isolate;overflow:hidden;border-radius:20px;margin-top:0;padding:48px 44px;min-height:360px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;gap:14px}
 .area-panel>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;z-index:-2}
 .area-panel::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(13,16,19,.92) 0%,rgba(13,16,19,.72) 45%,rgba(13,16,19,.2) 100%)}
 .area-panel h2{color:#fff;max-width:18ch}
@@ -259,7 +262,7 @@ section{padding:110px 0}
 .rev blockquote{margin:0;color:var(--text);font-size:16.5px;line-height:1.65}
 .rev .who{display:flex;align-items:center;gap:12px;margin-top:auto;border-top:1px solid var(--line);padding-top:16px}
 .rev .av{width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:800 16px/1 var(--display)}
-.rev .who b{display:block;color:var(--ink);font-size:15.5px}
+.rev .who b{display:block;color:var(--ink);font-size:15.5px;white-space:nowrap}
 .rev .who span{font-size:13.5px;color:var(--muted)}
 .rev .who svg.g{width:24px;height:24px;margin-left:auto}
 .tagph{position:absolute;top:26px;right:24px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:#fff;border-radius:999px;padding:4px 9px}
@@ -271,7 +274,7 @@ section{padding:110px 0}
 .dots{display:flex;gap:8px}
 .dots button{width:10px;height:10px;border-radius:999px;border:0;background:var(--silver-l);padding:0;transition:width .3s var(--ease),background .3s}
 .dots button[aria-current="true"]{width:28px;background:var(--brand)}
-.rev-sum{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:22px;font-weight:600;color:var(--muted)}
+.rev-sum{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 10px;margin-top:22px;font-weight:600;color:var(--muted)}
 .rev-sum svg.g{width:24px;height:24px}
 .rev-sum b{color:var(--ink);font-family:var(--display);font-size:18px}
 
@@ -352,14 +355,23 @@ footer{padding:80px 0 0;color:var(--muted);font-size:15.5px;border-top:4px solid
   .collage{max-width:560px}
   .bento{grid-template-columns:1fr 1fr}
   .card.tall{grid-row:auto}
+  .bento>.card:last-child{grid-column:1/-1;min-height:0}
   .steps{grid-template-columns:1fr 1fr;row-gap:40px}
   .steps svg.line{display:none}
   .step:nth-of-type(odd){margin-top:0}
-  .area-bottom{grid-template-columns:1fr;gap:0}
-  .area-card{max-width:480px}
-  .area-panel{margin-top:28px}
+  .map-stage>svg{right:2%;height:80%}
   .rev{flex-basis:calc((100% - 20px)/2)}
   .ft{grid-template-columns:1fr 1fr}
+}
+@media (max-width:880px){
+  .area-map{display:block;min-height:0;padding:var(--mapH) 0 0;--mapH:400px;background:linear-gradient(180deg,var(--steel) 0,#1f2731 calc(100% - 120px),var(--mist) calc(100% - 120px))}
+  .map-stage{bottom:auto;height:var(--mapH);background:radial-gradient(ellipse at 50% 50%,#243040 0%,var(--steel) 65%)}
+  .map-stage>svg{right:50%;transform:translate(50%,-50%);height:86%;max-width:92%}
+  .map-hud{right:50%;bottom:auto;top:14px;transform:translate(50%,8px);white-space:nowrap}
+  .map-hud.show{transform:translate(50%,0)}
+  .area-in{margin-top:-48px}
+  .area-card{width:auto;max-width:560px;margin:0 auto}
+  .area-bottom{padding-top:40px}
 }
 @media (max-width:720px){
   body{font-size:16px;padding-bottom:74px}
@@ -390,18 +402,31 @@ footer{padding:80px 0 0;color:var(--muted);font-size:15.5px;border-top:4px solid
   .card{min-height:0}
   .card.photo{min-height:280px}
   .proc-head{flex-direction:column;align-items:flex-start}
-  .area-map{height:360px}
-  .area-map>svg{right:50%;transform:translate(50%,-50%);height:84%}
-  .map-hud{right:50%;bottom:auto;top:16px;transform:translate(50%,8px);white-space:nowrap}
-  .map-hud.show{transform:translate(50%,0)}
-  .area-card{margin-top:-60px;padding:26px 18px 20px}
-  .area-panel{padding:32px 22px;min-height:320px;margin-top:28px}
+  .area-map{--mapH:330px}
+  .area-card{padding:26px 18px 20px}
+  .area-panel{padding:32px 22px;min-height:320px}
   .area-panel::before{background:linear-gradient(200deg,rgba(13,16,19,.3) 0%,rgba(13,16,19,.75) 45%,rgba(13,16,19,.92) 100%)}
   .rev{flex-basis:88%}
   .cta .btns{width:100%}
   .ft{grid-template-columns:1fr;gap:36px}
   .mbar{display:grid;grid-template-columns:1.2fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -10px 30px -20px rgba(0,0,0,.4)}
   .mbar .btn{justify-content:center;padding:6px 14px 6px 6px}
+}
+@media (max-width:400px){
+  .wrap{padding:0 14px}
+  .g-pill{gap:7px;padding-right:10px}
+  .g-pill .stars svg{width:12px;height:12px}
+  .g-pill b{font-size:15px}
+  .g-pill small{font-size:12px}
+  .area-card .ns{display:none}
+  .towns{gap:8px}
+  .town{font-size:14px;padding:10px 8px;gap:5px}
+  .quote{padding:22px 14px}
+  .btn{font-size:15px}
+}
+@media (min-width:1700px){
+  :root{--wrap:1320px}
+  body{font-size:18px}
 }
 </style>
 </head>
@@ -618,6 +643,7 @@ footer{padding:80px 0 0;color:var(--muted);font-size:15.5px;border-top:4px solid
 <!-- Placeholder towns (843 area): confirm the client's real service area before launch -->
 <section class="area" id="areas">
   <div class="area-map">
+    <div class="map-stage">
     <svg viewBox="-10 -10 620 500" role="img" aria-label="Map of South Carolina showing CS Septic service areas">
       <defs>
         <pattern id="mapdots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="4.5" cy="4.5" r="1.6" fill="#7fa6ee" opacity=".45"/></pattern>
@@ -636,9 +662,8 @@ footer{padding:80px 0 0;color:var(--muted);font-size:15.5px;border-top:4px solid
       </g>
     </svg>
     <div class="map-hud" id="mapHud" aria-live="polite"><i><svg><use href="#i-pin"/></svg></i><span>Serving <b id="hudTown">Myrtle Beach</b> &amp; nearby</span></div>
-  </div>
-  <div class="wrap">
-    <div class="area-bottom">
+    </div>
+    <div class="wrap area-in">
       <div class="area-card rv">
         <h2>Our Service Areas</h2>
         <p class="hint">Tap a town to find it on the map.</p>
@@ -651,8 +676,12 @@ footer{padding:80px 0 0;color:var(--muted);font-size:15.5px;border-top:4px solid
           <button class="town" data-town="Summerville" aria-pressed="false"><svg><use href="#i-pin"/></svg>Summerville</button>
           <button class="town all" data-town="" aria-pressed="false"><svg><use href="#i-target"/></svg>Show all areas</button>
         </div>
-        <a class="btn btn-brand" href="tel:+15550100123"><span class="ic"><svg><use href="#i-phone"/></svg></span>Not sure? Call (555) 010-0123</a>
+        <a class="btn btn-brand" href="tel:+15550100123"><span class="ic"><svg><use href="#i-phone"/></svg></span><span><span class="ns">Not sure? </span>Call (555) 010-0123</span></a>
       </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="area-bottom">
       <div class="area-panel rv">
         <img src="assets/img/brick-home.jpg" alt="Brick home with a well-kept lawn in a South Carolina neighborhood" loading="lazy">
         <span class="crumb dark" style="align-self:flex-start"><b>CS Septic</b>Areas We Serve</span>
@@ -691,7 +720,7 @@ footer{padding:80px 0 0;color:var(--muted);font-size:15.5px;border-top:4px solid
         <button class="car-btn next" aria-label="Next reviews"><svg><use href="#i-arrow"/></svg></button>
       </div>
     </div>
-    <div class="rev-sum rv"><svg class="g"><use href="#i-g"/></svg><b>5.0</b><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>· 120+ Google reviews</div>
+    <div class="rev-sum rv"><svg class="g"><use href="#i-g"/></svg><b>5.0</b><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span>· 120+ Google reviews</span></div>
   </div>
 </section>
 
@@ -786,7 +815,7 @@ footer{padding:80px 0 0;color:var(--muted);font-size:15.5px;border-top:4px solid
   });
 
   // service-area map: select a town, zoom + pan to its pin
-  const svg = document.querySelector('.area-map svg'), g = document.getElementById('mapg');
+  const svg = document.querySelector('.map-stage>svg'), g = document.getElementById('mapg');
   const hud = document.getElementById('mapHud'), hudTown = document.getElementById('hudTown');
   const towns = [...document.querySelectorAll('.town')], pins = [...document.querySelectorAll('.pin')];
   function focusTown(name) {
